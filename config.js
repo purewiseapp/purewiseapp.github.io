@@ -14,7 +14,7 @@ window.PW_CONFIG = {
   LAUNCH_NOTE: "Launch offer: use code LAUNCH for 25% off",
 
   // Pulsante discreto in fondo alla pagina /links/ (lascia "" per toglierlo)
-  RECOMMENDED_TEXT: "Recommended app: Garden of Greats",
+  RECOMMENDED_TEXT: "Recommended app: Garden of Greats (partner)",
   RECOMMENDED_LINK: "https://www.gardenofgreats.xyz/purewise",
 
   // Link del Free Sample gratuito su Gumroad (prodotto a 0). Lascia "" per nascondere il pulsante.
