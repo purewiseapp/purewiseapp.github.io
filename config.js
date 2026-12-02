@@ -14,7 +14,7 @@ window.PW_CONFIG = {
   FREE_SAMPLE_LINK: "https://purewise.gumroad.com/l/free-sample",
 
   // Prezzo mostrato sul sito (solo testo, il prezzo vero lo decidi su Gumroad)
-  PRICE: "€12",
+  PRICE: "€9.99",
 
   // ACCESSO ALL'APP — due possibilità:
   // 1) CODICE PERSONALE (consigliato): ogni cliente riceve da Gumroad un codice suo.
