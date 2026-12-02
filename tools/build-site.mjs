@@ -50,12 +50,12 @@ ${extraCss.map((c) => `<link rel="stylesheet" href="${up}${c}">`).join("\n")}
 }
 const svgDefs = `<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="ink-rough"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="0.9"/></filter></svg>`;
 const topbar = (up, page) => `<header class="site-top paper-bar-top"><div class="in">
-  <a class="wm" href="${up}" aria-label="pure.wise, home">${COLUMN}<span>pure.wise</span></a>
+  <a class="wm" href="${up}handbook/" aria-label="The pure.wise Handbook">${COLUMN}<span>pure.wise</span></a>
   <a class="btn ink sm cta-sm" href="${esc(GUM)}" data-track="get-handbook">Get the Handbook</a>
 </div></header>`;
 const footer = (up) => `<footer class="site-foot"><div class="wrap">
   ${COLUMN}
-  <nav><a href="${up}">The Handbook</a><a href="${up}free/">Free chapter</a><a href="${esc(C.TIKTOK_LINK)}" target="_blank" rel="noopener">TikTok</a>${C.INSTAGRAM_LINK ? `<a href="${esc(C.INSTAGRAM_LINK)}" target="_blank" rel="noopener">Instagram</a>` : ""}<a href="${up}legal/">Privacy & terms</a></nav>
+  <nav><a href="${up}handbook/">The Handbook</a><a href="${up}">Links</a><a href="${up}free/">Free chapter</a><a href="${esc(C.TIKTOK_LINK)}" target="_blank" rel="noopener">TikTok</a>${C.INSTAGRAM_LINK ? `<a href="${esc(C.INSTAGRAM_LINK)}" target="_blank" rel="noopener">Instagram</a>` : ""}<a href="${up}legal/">Privacy & terms</a></nav>
   <p>© pure.wise. Quotes from public-domain translations. A philosophy guide, not therapy or medical advice.</p>
 </div></footer>`;
 const scripts = (up) => `<script src="${up}assets/js/site.js" defer></script>`;
@@ -71,7 +71,7 @@ const ordinal = ["", "One", "Two", "Three", "Four", "Five", "Six"];
 /* ============================================================ SALES PAGE */
 function salesPage() {
   const sample = book.chapters.flatMap((c) => c.quotes || []).find((q) => q.id === "marcus-meditations-12-17");
-  const sit = book.chapters.map((c) => `<li class="paper-card"><span class="emboss-num" aria-hidden="true">${ROMAN[c.number]}</span><strong>${esc(c.title)}</strong><span>${esc(c.card_subtitle)}</span>${c.free ? `<a class="free-tag" href="free/" data-track="free-chapter">Free to read →</a>` : ""}</li>`).join("");
+  const sit = book.chapters.map((c) => `<li class="paper-card"><span class="emboss-num" aria-hidden="true">${ROMAN[c.number]}</span><strong>${esc(c.title)}</strong><span>${esc(c.card_subtitle)}</span>${c.free ? `<a class="free-tag" href="../free/" data-track="free-chapter">Free to read →</a>` : ""}</li>`).join("");
   const shots = [["today", "Today: one quote a day"], ["situations", "Choose your situation"], ["search", "Or type what’s happening"], ["chapter", "Every chapter, step by step"], ["why", "Who said it, and why"]];
   const faq = [
     ["What do I get?", `The pure.wise Handbook as a private web app (14 situations, ${nQuotes} real quotes with full explanations, quote of the day, search, saved lines, the three Stoics’ biographies), plus the complete Handbook as a PDF.`],
@@ -82,9 +82,9 @@ function salesPage() {
     ["What if I don’t like it?", "Refunds follow the policy shown on the Gumroad product page before you buy."],
     ["Will there be new chapters?", "Yes. New situations will be added over time, and they are free for everyone who already has the Handbook."],
   ];
-  return `${head({ title: "The pure.wise Handbook — What the Stoics would do in the hardest moments of life", desc: "Fake friends, disrespect, betrayal, fear, failure, loss. 14 situations, real Stoic quotes with their sources, and what to do today. An app for your phone, plus a PDF.", og: "og-default.jpg", path: "", depth: 0, extraCss: ["app/app.css"] })}
+  return `${head({ title: "The pure.wise Handbook — What the Stoics would do in the hardest moments of life", desc: "Fake friends, disrespect, betrayal, fear, failure, loss. 14 situations, real Stoic quotes with their sources, and what to do today. An app for your phone, plus a PDF.", og: "og-default.jpg", path: "handbook/", depth: 1, extraCss: ["app/app.css"] })}
 <body data-page="sales">${svgDefs}
-${topbar("./")}
+${topbar("../")}
 <main class="site">
   <section class="wrap hero">
     <div>
@@ -93,12 +93,12 @@ ${topbar("./")}
       <p class="lede">${esc(book.subtitle)}.</p>
       <div class="btns">
         <a class="btn ink" href="${esc(GUM)}" data-track="get-handbook">Get the Handbook ${ARROW}</a>
-        <a class="btn line" href="free/" data-track="free-chapter">Read a free chapter</a>
+        <a class="btn line" href="../free/" data-track="free-chapter">Read a free chapter</a>
       </div>
       ${C.FREE_SAMPLE_LINK ? `<p class="meta-row"><a href="${esc(C.FREE_SAMPLE_LINK)}" data-track="free-sample">Or get the free sample (PDF) →</a></p>` : ""}
       <p class="meta-row">14 situations · ${nQuotes} real quotes · works offline on iPhone and Android</p>
     </div>
-    <div class="phone"><img src="assets/site/shot-today.jpg" alt="The pure.wise Handbook app: today’s quote on paper" width="786" height="1704"></div>
+    <div class="phone"><img src="../assets/site/shot-today.jpg" alt="The pure.wise Handbook app: today’s quote on paper" width="786" height="1704"></div>
   </section>
 
   <section class="s"><div class="narrow">
@@ -143,7 +143,7 @@ ${topbar("./")}
   <section class="s"><div class="wrap">
     <p class="eyebrow">The app</p>
     <h2 class="h">Made to be opened in the moment</h2>
-    <div class="shots">${shots.map(([f, c]) => `<figure><div class="phone"><img src="assets/site/shot-${f}.jpg" alt="${esc(c)}" loading="lazy" width="786" height="1704"></div><figcaption>${esc(c)}</figcaption></figure>`).join("")}</div>
+    <div class="shots">${shots.map(([f, c]) => `<figure><div class="phone"><img src="../assets/site/shot-${f}.jpg" alt="${esc(c)}" loading="lazy" width="786" height="1704"></div><figcaption>${esc(c)}</figcaption></figure>`).join("")}</div>
   </div></section>
 
   <section class="s"><div class="wrap cred">
@@ -190,8 +190,8 @@ ${topbar("./")}
     <p class="tiny" style="margin-top:1rem">Instant access by email · App + PDF · Secure payment by Gumroad</p>
   </div></section>
 </main>
-${footer("./")}
-${scripts("./")}
+${footer("../")}
+${scripts("../")}
 </body></html>
 `;
 }
@@ -238,7 +238,7 @@ ${topbar("../")}
     <ul class="rest">${rest}</ul>
     <div class="btns">
       <a class="btn ink" href="${esc(GUM)}" data-track="get-handbook">Get the Handbook ${ARROW}</a>
-      <a class="btn line" href="../" data-track="sales-page">See what’s inside</a>
+      <a class="btn line" href="../handbook/" data-track="sales-page">See what’s inside</a>
       ${C.FREE_SAMPLE_LINK ? `<a class="btn line" href="${esc(C.FREE_SAMPLE_LINK)}" data-track="free-sample">Free sample (PDF)</a>` : ""}
     </div>
   </section>
@@ -252,7 +252,7 @@ ${scripts("../")}
 
 /* ============================================================ LINK IN BIO */
 function linksPage() {
-  return `${head({ title: "pure.wise", desc: "Nothing is yours but your mind. The pure.wise Handbook, a free chapter, and one Stoic quote a day.", og: "og-links.jpg", path: "links/", depth: 1 })}
+  return `${head({ title: "pure.wise", desc: "Nothing is yours but your mind. The pure.wise Handbook, a free chapter, and one Stoic quote a day.", og: "og-links.jpg", path: "", depth: 0 })}
 <body data-page="links">${svgDefs}
 <main class="links-page paper-page">
   ${COLUMN.replace("<svg", '<svg class="mark"')}
@@ -261,15 +261,15 @@ function linksPage() {
   <ul class="link-list">
     <li><a class="btn ink" href="${esc(GUM)}" data-track="links-get-handbook">Get The pure.wise Handbook</a>
       ${C.LAUNCH_NOTE ? `<p class="launch-note">${esc(C.LAUNCH_NOTE)}</p>` : ""}</li>
-    <li><a class="btn paper paper-card" href="../free/" data-track="links-free-chapter">Read a free chapter</a></li>
+    <li><a class="btn paper paper-card" href="free/" data-track="links-free-chapter">Read a free chapter</a></li>
     ${C.FREE_SAMPLE_LINK ? `<li><a class="btn paper paper-card" href="${esc(C.FREE_SAMPLE_LINK)}" data-track="links-free-sample">Free sample (PDF)</a></li>` : ""}
     <li><a class="btn paper paper-card" href="${esc(C.TIKTOK_LINK)}" target="_blank" rel="noopener" data-track="links-tiktok">TikTok @pure.wise5</a></li>
     ${C.INSTAGRAM_LINK ? `<li><a class="btn paper paper-card" href="${esc(C.INSTAGRAM_LINK)}" target="_blank" rel="noopener" data-track="links-instagram">Instagram</a></li>` : ""}
   </ul>
   ${C.RECOMMENDED_LINK && C.RECOMMENDED_TEXT ? `<p class="recommend"><a class="btn line sm" href="${esc(C.RECOMMENDED_LINK)}" target="_blank" rel="noopener" data-track="links-recommended">${esc(C.RECOMMENDED_TEXT)}</a></p>` : ""}
-  <p class="tiny" style="margin-top:${C.RECOMMENDED_LINK ? "1.4rem" : "2.4rem"}"><a href="../legal/">Privacy & terms</a></p>
+  <p class="tiny" style="margin-top:${C.RECOMMENDED_LINK ? "1.4rem" : "2.4rem"}"><a href="legal/">Privacy & terms</a></p>
 </main>
-${scripts("../")}
+${scripts("./")}
 </body></html>
 `;
 }
@@ -311,9 +311,28 @@ ${scripts("../")}
 `;
 }
 
-fs.writeFileSync("index.html", salesPage());
-for (const [dir, fn] of [["free", freePage], ["links", linksPage], ["legal", legalPage]]) {
+fs.writeFileSync("index.html", linksPage());
+// pages that only send visitors on to the new address (old links keep working)
+const redirect = (to, keepHash = false) => `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>pure.wise</title>
+<meta name="robots" content="noindex"><link rel="canonical" href="${SITE}${to}">
+<meta http-equiv="refresh" content="0; url=${to}">
+<script>location.replace(${JSON.stringify(to)}${keepHash ? " + location.hash" : ""});</script></head>
+<body style="font-family:Georgia,serif;padding:2rem">Moved to <a href="${to}">${SITE}${to}</a></body></html>
+`;
+const REDIRECTS = [["links", "/"], ["purewise", "/"], ["purewise/links", "/"], ["purewise/handbook", "/handbook/"],
+  ["purewise/free", "/free/"], ["purewise/legal", "/legal/"], ["purewise/app", "/app/", true]];
+for (const [dir, to, h] of REDIRECTS) { fs.mkdirSync(dir, { recursive: true }); fs.writeFileSync(`${dir}/index.html`, redirect(to, h)); }
+// the old app address had its own offline service worker: replace it with one that removes itself and sends the phone to /app/
+fs.writeFileSync("purewise/app/sw.js", `/* retired: the app moved to /app/ */
+self.addEventListener("install", () => self.skipWaiting());
+self.addEventListener("activate", (e) => e.waitUntil((async () => {
+  for (const k of await caches.keys()) await caches.delete(k);
+  await self.registration.unregister();
+  for (const c of await self.clients.matchAll({ type: "window" })) c.navigate("/app/" + new URL(c.url).hash);
+})()));
+`);
+for (const [dir, fn] of [["handbook", salesPage], ["free", freePage], ["legal", legalPage]]) {
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(`${dir}/index.html`, fn());
 }
-console.log("site pages written: index.html, free/, links/, legal/");
+console.log("site pages written: / (links), handbook/, free/, legal/ + redirects from old /purewise/ addresses");

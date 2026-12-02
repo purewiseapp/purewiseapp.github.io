@@ -5,7 +5,7 @@
 window.PW_CONFIG = {
   // Indirizzo del sito una volta online (es. "https://tuonome.github.io/purewise"), senza "/" finale.
   // Serve per le immagini di anteprima quando il link viene condiviso.
-  SITE_URL: "https://purewiseapp.github.io/purewise",
+  SITE_URL: "https://purewiseapp.github.io",
 
   // Link del prodotto su Gumroad (lo incolli quando crei il prodotto)
   GUMROAD_LINK: "https://purewise.gumroad.com/l/handbook",

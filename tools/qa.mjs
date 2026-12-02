@@ -35,7 +35,7 @@ for (const [dev, vp] of [["iphone15", { width: 393, height: 852 }], ["galaxyS23"
     if (overflow) issues.push(`${dev}: horizontal overflow on ${url}`);
   };
   for (const r of routes) await check(BASE + "app/" + r);
-  for (const r of ["", "free/", "links/", "legal/"]) await check(BASE + r);
+  for (const r of ["", "handbook/", "free/", "legal/"]) await check(BASE + r);
   await ctx.close();
 }
 await b.close();

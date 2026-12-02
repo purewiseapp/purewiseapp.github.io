@@ -37,11 +37,12 @@ Le cartelle `private/` (i PDF), `sources/` e `references/` **non** vengono caric
 4. In «Branch» scegli **main** e accanto **/(root)**. Clicca **Save**.
 5. Aspetta 1–2 minuti e ricarica la pagina: in alto compare **«Your site is live at https://TUO-USERNAME.github.io/purewise/»**.
 
-I tuoi indirizzi saranno:
-- Sito: `https://TUO-USERNAME.github.io/purewise/`
-- **App (solo per chi compra):** `https://TUO-USERNAME.github.io/purewise/app/`
-- Capitolo gratuito: `https://TUO-USERNAME.github.io/purewise/free/`
-- **Link per la bio di TikTok:** `https://TUO-USERNAME.github.io/purewise/links/`
+I tuoi indirizzi (dopo il passaggio al «user site», dicembre 2026):
+- **Home = pagina links (per la bio di TikTok):** `https://purewiseapp.github.io/`
+- Pagina di vendita: `https://purewiseapp.github.io/handbook/`
+- **App (solo per chi compra):** `https://purewiseapp.github.io/app/`
+- Capitolo gratuito: `https://purewiseapp.github.io/free/`
+- I vecchi indirizzi con `/purewise/` portano automaticamente a quelli nuovi.
 
 ## PASSO 5 — Statistiche GoatCounter (5 min)
 
@@ -96,7 +97,7 @@ Tutti i testi da copiare e le immagini sono nella cartella **`private/gumroad/`*
 
 ## PASSO 10 — TikTok
 
-**Link per la bio:** `https://TUO-USERNAME.github.io/purewise/links/`
+**Link per la bio:** `https://purewiseapp.github.io/`
 (TikTok → Modifica profilo → Sito web)
 
 **Bio suggerite** (max 160 caratteri):
