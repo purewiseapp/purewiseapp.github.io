@@ -10,6 +10,13 @@ window.PW_CONFIG = {
   // Link del prodotto su Gumroad (lo incolli quando crei il prodotto)
   GUMROAD_LINK: "https://purewise.gumroad.com/l/handbook",
 
+  // Riga piccola sotto "Get The pure.wise Handbook" nella pagina /links/ (lascia "" per toglierla)
+  LAUNCH_NOTE: "Launch offer: use code LAUNCH for 25% off",
+
+  // Pulsante discreto in fondo alla pagina /links/ (lascia "" per toglierlo)
+  RECOMMENDED_TEXT: "Recommended app: Garden of Greats",
+  RECOMMENDED_LINK: "https://www.gardenofgreats.xyz/purewise",
+
   // Link del Free Sample gratuito su Gumroad (prodotto a 0). Lascia "" per nascondere il pulsante.
   FREE_SAMPLE_LINK: "https://purewise.gumroad.com/l/free-sample",
 

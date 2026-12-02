@@ -259,13 +259,15 @@ function linksPage() {
   <h1>pure.wise</h1>
   <p class="bio">Nothing is yours but your mind.</p>
   <ul class="link-list">
-    <li><a class="btn ink" href="${esc(GUM)}" data-track="links-get-handbook">Get The pure.wise Handbook</a></li>
+    <li><a class="btn ink" href="${esc(GUM)}" data-track="links-get-handbook">Get The pure.wise Handbook</a>
+      ${C.LAUNCH_NOTE ? `<p class="launch-note">${esc(C.LAUNCH_NOTE)}</p>` : ""}</li>
     <li><a class="btn paper paper-card" href="../free/" data-track="links-free-chapter">Read a free chapter</a></li>
     ${C.FREE_SAMPLE_LINK ? `<li><a class="btn paper paper-card" href="${esc(C.FREE_SAMPLE_LINK)}" data-track="links-free-sample">Free sample (PDF)</a></li>` : ""}
     <li><a class="btn paper paper-card" href="${esc(C.TIKTOK_LINK)}" target="_blank" rel="noopener" data-track="links-tiktok">TikTok @pure.wise5</a></li>
     ${C.INSTAGRAM_LINK ? `<li><a class="btn paper paper-card" href="${esc(C.INSTAGRAM_LINK)}" target="_blank" rel="noopener" data-track="links-instagram">Instagram</a></li>` : ""}
   </ul>
-  <p class="tiny" style="margin-top:2.4rem"><a href="../legal/">Privacy & terms</a></p>
+  ${C.RECOMMENDED_LINK && C.RECOMMENDED_TEXT ? `<p class="recommend"><a class="btn line sm" href="${esc(C.RECOMMENDED_LINK)}" target="_blank" rel="noopener" data-track="links-recommended">${esc(C.RECOMMENDED_TEXT)}</a></p>` : ""}
+  <p class="tiny" style="margin-top:${C.RECOMMENDED_LINK ? "1.4rem" : "2.4rem"}"><a href="../legal/">Privacy & terms</a></p>
 </main>
 ${scripts("../")}
 </body></html>

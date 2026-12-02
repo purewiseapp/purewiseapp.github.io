@@ -125,3 +125,7 @@ main.site { max-width: none; padding: 0; }
 .site .qcard + .qref { margin-bottom: 0; }
 .rest { gap: .45rem; }
 .rest li { padding: .3rem .7rem; border: 1px solid var(--rule); border-radius: 999px; font-size: .95rem; }
+/* /links/ extras */
+.launch-note { margin: .55rem 0 0; font-family: var(--serif-display); font-style: italic; font-size: .95rem; color: var(--ink-soft); mix-blend-mode: var(--ink-blend); }
+.recommend { margin: 2.2rem 0 0; }
+.recommend .btn.sm { min-height: 40px; font-size: .9rem; color: var(--ink-soft); box-shadow: inset 0 0 0 1px var(--rule); }
