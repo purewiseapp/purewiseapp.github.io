@@ -35,5 +35,5 @@ window.PW_CONFIG = {
   CONTACT_EMAIL: "purewise.handbook@gmail.com",
 
   // GoatCounter (statistiche senza cookie): es. "purewise" se il tuo indirizzo è purewise.goatcounter.com
-  GOATCOUNTER_CODE: "",
+  GOATCOUNTER_CODE: "purewise",
 };
