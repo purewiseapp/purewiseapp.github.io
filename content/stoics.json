@@ -1,0 +1,125 @@
+[
+  {
+    "id": "marcus-aurelius",
+    "name": "Marcus Aurelius",
+    "dates": "AD 121–180",
+    "tagline": "The emperor who wrote to himself",
+    "signature_quote": "marcus-meditations-12-17",
+    "sections": [
+      {
+        "h": "His life",
+        "p": [
+          "Marcus Aurelius was born in Rome in AD 121 into a rich and well-connected family. His father died when he was about three, and he was raised by his mother and his grandfather. As a boy he caught the attention of the emperor Hadrian, who arranged for him to be adopted by his chosen successor, Antoninus Pius. From his teens, Marcus was being trained to rule.",
+          "He studied rhetoric with the best teachers in Rome, but philosophy won him over. In the first book of the Meditations he thanks his teacher Junius Rusticus for introducing him to the teachings of Epictetus, the former slave whose words appear throughout this Handbook."
+        ]
+      },
+      {
+        "h": "His times",
+        "p": [
+          "Marcus became emperor in AD 161 and, unusually, shared power with his adoptive brother Lucius Verus. His reign was almost never peaceful: a war with Parthia in the East, then a devastating epidemic, the Antonine plague, brought back by returning soldiers, and years of war against Germanic tribes along the Danube. He spent much of his last decade in military camps far from Rome.",
+          "In AD 175 one of his most trusted generals, Avidius Cassius, declared himself emperor. The revolt collapsed within months, and Marcus is remembered for treating the rebel’s family with mercy. That same year his wife Faustina died. Several of their children had died young. Marcus himself died on campaign in AD 180."
+        ]
+      },
+      {
+        "h": "What he wrote",
+        "p": [
+          "During those years Marcus kept a private notebook, written in Greek, the language of philosophy. It was never meant for anyone else; in the manuscripts its title is simply “to himself.” Today we call it the Meditations: twelve short books of reminders, arguments with himself, and notes on how to stay just, patient and calm under pressure. That it survived at all is something of an accident of history."
+        ]
+      },
+      {
+        "h": "Why he still matters",
+        "p": [
+          "The Meditations are not a lecture. They are the record of a man with unlimited power trying, every day, not to be corrupted by it, and often admitting where he fell short. That honesty is why millions of people still read him. When Marcus tells himself to be patient with difficult people, or to get out of bed and do his work, he is not talking down to us. He is talking to himself, and we are allowed to listen."
+        ]
+      }
+    ],
+    "portrait": {
+      "src": "marcus-aurelius",
+      "caption": "Marble bust of Marcus Aurelius, 2nd century AD. Glyptothek, Munich.",
+      "credit": "Photo: public domain, via Wikimedia Commons.",
+      "source": "https://commons.wikimedia.org/wiki/File:Marcus_Aurelius_Glyptothek_M%C3%BCnchen_(3x4_cropped).jpg"
+    }
+  },
+  {
+    "id": "seneca",
+    "name": "Seneca",
+    "dates": "c. 4 BC–AD 65",
+    "tagline": "The adviser to a tyrant who wrote letters to a friend",
+    "signature_quote": "seneca-letters-13-4",
+    "sections": [
+      {
+        "h": "His life",
+        "p": [
+          "Lucius Annaeus Seneca was born in Corduba, in Roman Spain (today’s Córdoba), and brought to Rome as a child. His health was poor all his life, and he later wrote about how philosophy kept him going through long illness. He became a brilliant speaker and writer, and entered the Senate.",
+          "His career was a series of dangerous turns. The emperor Caligula is said to have considered having him killed out of jealousy for his talent. Under Claudius, in AD 41, he was exiled to the island of Corsica, where he spent eight years. In AD 49 he was recalled to Rome to tutor a twelve-year-old boy: the future emperor Nero."
+        ]
+      },
+      {
+        "h": "His times",
+        "p": [
+          "When Nero became emperor in AD 54, Seneca became one of the most powerful men in Rome, guiding the young ruler together with the prefect Burrus. The early years of Nero’s reign were remembered as good ones. But Nero grew more violent. After the murder of his mother Agrippina and the death of Burrus, Seneca withdrew from public life around AD 62 and tried to hand his huge fortune back to the emperor.",
+          "It did not save him. In AD 65, after a failed plot against Nero, Seneca was ordered to take his own life. The historian Tacitus describes his death in detail: calm, surrounded by friends, telling them that he left them the only thing he still had, the pattern of his life."
+        ]
+      },
+      {
+        "h": "What he wrote",
+        "p": [
+          "Seneca wrote a great deal: tragedies for the stage, works on nature, essays such as On Anger, On the Shortness of Life and On the Happy Life, and, in his last years, 124 letters to his younger friend Lucilius. The Letters are the heart of his philosophy: practical, personal, full of everyday examples, written as one friend helping another."
+        ]
+      },
+      {
+        "h": "Why he still matters",
+        "p": [
+          "Seneca was not a saint, and his critics said so even in his lifetime: he preached simplicity while being one of the richest men in Rome. He knew it, and wrote openly about his own weaknesses. That is exactly what makes him useful. He writes not as someone who has arrived, but as someone still on the way, sharing what helps. Few writers have spoken so clearly about fear, anger, grief and the use of time."
+        ]
+      }
+    ],
+    "portrait": {
+      "src": "seneca",
+      "caption": "The only securely identified ancient portrait of Seneca: a Roman double herm in Berlin, shared with Socrates and inscribed with his name. Engraving from Meyers Konversations-Lexikon, 19th century.",
+      "credit": "Public domain, via Wikimedia Commons.",
+      "source": "https://commons.wikimedia.org/wiki/File:Meyers_b18_s0742_b1.png"
+    }
+  },
+  {
+    "id": "epictetus",
+    "name": "Epictetus",
+    "dates": "c. AD 50–135",
+    "tagline": "The slave who became the teacher of an empire",
+    "signature_quote": "epictetus-enchiridion-1",
+    "sections": [
+      {
+        "h": "His life",
+        "p": [
+          "Epictetus was born around AD 50 in Hierapolis, in Phrygia (in today’s Turkey). Very little is known about his early life, except that he was a slave in Rome. His master was Epaphroditus, a powerful freedman who served the emperor Nero. Epictetus was lame; one later story blamed a cruel master, but the commentator Simplicius says he was weak in body and lame from an early age.",
+          "His master allowed him to attend the lectures of Musonius Rufus, one of the leading Stoic teachers of the time. At some point Epictetus was freed, and he began to teach philosophy in Rome himself."
+        ]
+      },
+      {
+        "h": "His times",
+        "p": [
+          "Around AD 90 the emperor Domitian expelled the philosophers from Rome. Epictetus moved to Nicopolis, a city on the west coast of Greece, and opened a school there. He taught until old age, and his reputation spread across the empire: young men from wealthy families travelled to hear him, and later writers say he was admired even by emperors.",
+          "He lived very simply and never married. According to ancient sources, late in life he took in a child whose parents were going to abandon it, and brought it up with the help of a woman."
+        ]
+      },
+      {
+        "h": "What he wrote",
+        "p": [
+          "Nothing. Like Socrates, Epictetus taught by talking. One of his students, Arrian, who later became a famous historian, wrote down his lessons in what we call the Discourses, and made a short summary of the core ideas: the Enchiridion, or handbook. It was meant to be kept at hand, and it gave this Handbook its name."
+        ]
+      },
+      {
+        "h": "Why he still matters",
+        "p": [
+          "Epictetus starts from a simple distinction: some things are up to us, our judgments and our choices, and some are not, everything else. A man who had once owned nothing, not even himself, built his whole life on that idea, and found a freedom that no master could take away. His teaching shaped Marcus Aurelius, and it still helps anyone who feels powerless to find the one thing that is always theirs."
+        ]
+      }
+    ],
+    "portrait": {
+      "src": "epictetus",
+      "caption": "An imagined portrait: no ancient likeness of Epictetus survives. Frontispiece of an edition of the Enchiridion (Oxford, 1715), engraved by Michael Burghers, showing him with the crutch of a lame man.",
+      "credit": "Public domain, via Wikimedia Commons.",
+      "source": "https://commons.wikimedia.org/wiki/File:Epicteti_Enchiridion_Latinis_versibus_adumbratum_(Oxford_1715)_frontispiece.jpg"
+    }
+  }
+]

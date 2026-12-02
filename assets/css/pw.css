@@ -1,0 +1,164 @@
+/* ============================================================
+   pure.wise — shared paper & ink styles
+   Used by the app, the free chapter, the public site and the PDF.
+   ============================================================ */
+
+@font-face { font-family: "Tinos"; src: url("../fonts/tinos-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Tinos"; src: url("../fonts/tinos-latin-400-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Tinos"; src: url("../fonts/tinos-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Literata"; src: url("../fonts/literata-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Literata"; src: url("../fonts/literata-latin-400-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Literata"; src: url("../fonts/literata-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+
+:root {
+  --ink-rgb: 24 21 20;                 /* exactly the TikTok ink: rgb(24,21,20) */
+  --ink: rgb(var(--ink-rgb) / .93);    /* 93%: the paper grain shows through, like the images */
+  --ink-soft: rgb(var(--ink-rgb) / .72);
+  --ink-faint: rgb(var(--ink-rgb) / .5);
+  --rule: rgb(var(--ink-rgb) / .22);
+  --paper-solid: #d8d3c8;              /* fallback before the texture loads */
+  --card-edge: rgb(70 58 44 / .16);
+  --shadow: 0 1px 1px rgb(60 45 30 / .10), 0 10px 28px -14px rgb(60 45 30 / .45);
+  --serif-display: "Tinos", "Liberation Serif", "Times New Roman", serif;
+  --serif-text: "Literata", "Tinos", Georgia, serif;
+  --ink-blend: multiply;
+  --tex-page: image-set(url("../textures/paper-portrait.webp") type("image/webp"), url("../textures/paper-portrait.jpg") type("image/jpeg"));
+  --tex-page-wide: image-set(url("../textures/paper-landscape.webp") type("image/webp"), url("../textures/paper-landscape.jpg") type("image/jpeg"));
+  --tex-card: image-set(url("../textures/card.webp") type("image/webp"), url("../textures/card.jpg") type("image/jpeg"));
+  --ease: cubic-bezier(.22, .61, .36, 1);
+  color-scheme: light;
+}
+
+/* Evening mode: dark warm paper + ivory ink */
+:root[data-theme="night"] {
+  --ink-rgb: 244 236 221;
+  --ink: rgb(var(--ink-rgb) / .95);
+  --ink-soft: rgb(var(--ink-rgb) / .8);
+  --ink-faint: rgb(var(--ink-rgb) / .62);
+  --rule: rgb(var(--ink-rgb) / .24);
+  --paper-solid: #5b534a;
+  --card-edge: rgb(30 22 14 / .3);
+  --shadow: 0 1px 1px rgb(20 14 8 / .25), 0 14px 30px -14px rgb(20 14 8 / .6);
+  --ink-blend: normal;
+  --tex-page: image-set(url("../textures/paper-portrait-night.webp") type("image/webp"), url("../textures/paper-portrait-night.jpg") type("image/jpeg"));
+  --tex-page-wide: image-set(url("../textures/paper-landscape-night.webp") type("image/webp"), url("../textures/paper-landscape-night.jpg") type("image/jpeg"));
+  --tex-card: image-set(url("../textures/card-night.webp") type("image/webp"), url("../textures/card-night.jpg") type("image/jpeg"));
+  color-scheme: dark;
+}
+
+/* Text follows the system font size (iOS Dynamic Type / Android font scale) */
+html { font-size: 100%; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+@supports (font: -apple-system-body) { html { font: -apple-system-body; } }
+
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: var(--paper-solid);
+  color: var(--ink);
+  font-family: var(--serif-text);
+  font-size: 1.0625rem;
+  line-height: 1.62;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  -webkit-tap-highlight-color: transparent;
+}
+/* Fixed full-screen paper (works on iOS, unlike background-attachment: fixed) */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: var(--paper-solid) var(--tex-page) center / cover no-repeat;
+  transition: opacity .4s var(--ease);
+}
+@media (min-aspect-ratio: 4/5) { body::before { background-image: var(--tex-page-wide); } }
+
+/* Ink that sits *in* the paper: slight transparency + multiply + soft edge */
+.ink, h1, h2, h3, p, li, blockquote, figcaption, label, summary {
+  mix-blend-mode: var(--ink-blend);
+}
+h1, h2, h3, .display {
+  font-family: var(--serif-display);
+  font-weight: 400;
+  letter-spacing: -.005em;
+  -webkit-text-stroke: .012em currentColor;   /* the slightly heavy ink of the images */
+  text-shadow: 0 0 .6px rgb(var(--ink-rgb) / .35);
+}
+
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .18em; }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 1.5px solid var(--ink); outline-offset: 3px; border-radius: 2px; }
+
+/* ---------- Quote card: same look as the TikTok images ---------- */
+.qcard {
+  position: relative;
+  margin: 0;
+  padding: clamp(1.6rem, 7vw, 2.4rem) clamp(1.3rem, 6.5vw, 2.2rem) clamp(1.5rem, 6.5vw, 2.2rem);
+  background: var(--paper-solid) var(--tex-card) center / cover no-repeat;
+  border-radius: 2px;
+  box-shadow: var(--shadow), inset 0 0 0 1px var(--card-edge);
+  isolation: isolate;
+}
+.qcard blockquote {
+  margin: 0;
+  font-family: var(--serif-display);
+  font-size: clamp(1.35rem, 5.6vw, 1.75rem);
+  line-height: 1.3;                              /* lh = 1.30 x size, as in the generator */
+  text-align: left;
+  color: rgb(var(--ink-rgb) / .94);
+  -webkit-text-stroke: .022em currentColor;      /* stroke_width 4 @ 255px in the generator */
+  text-shadow: 0 0 .7px rgb(var(--ink-rgb) / .45);
+  mix-blend-mode: var(--ink-blend);
+  hanging-punctuation: first;
+  text-wrap: pretty;
+}
+.qcard .author {
+  display: block;
+  margin-top: .25em;                              /* gap 1.55 vs line 1.30 in the generator */
+  font-family: var(--serif-display);
+  font-size: clamp(1.35rem, 5.6vw, 1.75rem);
+  line-height: 1.3;
+  color: rgb(var(--ink-rgb) / .94);
+  -webkit-text-stroke: .022em currentColor;
+  text-shadow: 0 0 .7px rgb(var(--ink-rgb) / .45);
+  mix-blend-mode: var(--ink-blend);
+}
+.qcard.small blockquote, .qcard.small .author { font-size: clamp(1.15rem, 4.8vw, 1.4rem); }
+
+.qref {
+  margin: .7rem .15rem 0;
+  font-size: .8125rem;
+  line-height: 1.45;
+  color: var(--ink-soft);
+  letter-spacing: .01em;
+}
+.qref .work { font-style: italic; }
+.qref .adapted { display: block; font-style: italic; color: var(--ink-faint); }
+
+/* ---------- Thin ink line icons ---------- */
+.icon { width: 1.5rem; height: 1.5rem; fill: none; stroke: currentColor; stroke-width: 1.3; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.icon.fill { fill: currentColor; }
+
+/* ---------- Motion ---------- */
+@keyframes pw-rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@keyframes pw-fade { from { opacity: 0; } to { opacity: 1; } }
+.rise { animation: pw-rise .6s var(--ease) both; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
+
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+/* ---------- Paper surfaces ----------
+   NB: texture URLs must be *used* in this file (url() inside custom
+   properties resolves against the stylesheet that uses them). */
+.paper-card { background: var(--paper-solid) var(--tex-card) center / cover no-repeat; }
+.paper-bar-top { background: var(--paper-solid) var(--tex-page) left top / 100vw auto no-repeat; }
+.paper-bar-bottom { background: var(--paper-solid) var(--tex-page) left bottom / 100vw auto no-repeat; }
+.paper-page { background: var(--paper-solid) var(--tex-page) center / cover no-repeat; }
+@media (min-aspect-ratio: 4/5) {
+  .paper-bar-top { background-image: var(--tex-page-wide); background-size: 100vw auto; }
+  .paper-page { background-image: var(--tex-page-wide); }
+}

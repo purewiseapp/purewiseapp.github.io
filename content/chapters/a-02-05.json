@@ -1,0 +1,336 @@
+[
+  {
+    "id": "disrespect",
+    "number": 2,
+    "title": "Disrespect",
+    "card_subtitle": "When you’re insulted, ignored, or treated as less.",
+    "free": false,
+    "intro": "Being treated as less burns in a particular way. It makes you want to prove something, hit back, or disappear. The Stoics lived among emperors, slave-owners and rivals, and they thought hard about one question: can anyone actually lower you?",
+    "recognize": [
+      "Someone talked to you like you were nothing, and you replayed it all night.",
+      "They left you on read, then posted a story.",
+      "You got laughed at in front of people and froze.",
+      "You keep thinking of the perfect comeback, hours too late."
+    ],
+    "quotes": [
+      {
+        "id": "epictetus-enchiridion-20",
+        "text": "Remember that it is not he who reviles you or strikes you, who insults you, but it is your opinion about these things as being insulting.",
+        "original": "Remember that it is not he who reviles you or strikes you, who insults you, but it is your opinion about these things as being insulting.",
+        "adapted": false,
+        "author": "Epictetus",
+        "work": "Enchiridion",
+        "reference": "20",
+        "translator": "George Long",
+        "source_url": "https://www.gutenberg.org/ebooks/10661",
+        "who_he_was": "Epictetus knew insult from the inside. He was born a slave around AD 50 and spent his youth as someone else’s property in Rome, where being humiliated was simply part of the job. Freed later, he became one of the most respected teachers of his time. The Enchiridion, “the handbook,” is a short summary of his teaching made by his student Arrian.",
+        "why": "The Enchiridion was meant to be kept at hand, like a tool. This section belongs to its central idea: some things are in our power (our judgments, our choices) and others are not (what other people do). Epictetus applies it to the hardest case, being insulted or even hit. He continues: “When then a man irritates you, you must know that it is your own opinion which has irritated you.”",
+        "meaning": "“Reviles” means abuses with words. Epictetus separates two things: what they did, and the meaning you gave it. The words or the shove happen outside you. The verdict “I have been humiliated” is made inside you, and that verdict is yours to give or refuse. He is not saying the act was fine. He is saying it only becomes an insult to you if you agree that it lowers you.",
+        "today": "Next time someone talks down to you, notice the second step: the story you start telling yourself. “They think I’m nothing. Everyone saw.” Stop there and ask: is this actually true, or is it their opinion that I’m adopting? He also gives a practical trick in the same passage: “if you once gain time and delay, you will more easily master yourself.” Don’t answer in the first minute."
+      },
+      {
+        "id": "marcus-meditations-2-1",
+        "text": "Begin the morning by saying to yourself, I shall meet with the busybody, the ungrateful, arrogant, deceitful, envious, unsocial. All these things happen to them by reason of their ignorance of what is good and evil.",
+        "original": "Begin the morning by saying to thyself, I shall meet with the busybody, the ungrateful, arrogant, deceitful, envious, unsocial. All these things happen to them by reason of their ignorance of what is good and evil.",
+        "adapted": true,
+        "adaptation_note": "“thyself” changed to “yourself”.",
+        "author": "Marcus Aurelius",
+        "work": "Meditations",
+        "reference": "2.1",
+        "translator": "George Long",
+        "source_url": "https://www.gutenberg.org/ebooks/15877",
+        "who_he_was": "Marcus Aurelius was emperor of Rome from AD 161 to 180, and wrote the Meditations as a private notebook in Greek. Book 2 closes with the note “This in Carnuntum,” a military camp on the Danube, so this part was likely written on campaign: a man running a war, a court and an empire, dealing all day with people who flattered, lied and schemed.",
+        "why": "This is how Book 2 opens: a morning exercise. Marcus prepares himself for the day as he would for a march. He goes on: “I can neither be injured by any of them, for no one can fix on me what is ugly, nor can I be angry with my kinsman, nor hate him. For we are made for co-operation.” He is not expecting a good day. He is deciding in advance how he will meet a bad one.",
+        "meaning": "A “busybody” is someone who meddles in what isn’t theirs. “Unsocial” means hostile to others. Marcus isn’t being cynical. He is being realistic: you will meet rude people today, so don’t be surprised. And he gives the reason they behave this way: they don’t know what is truly good. Their rudeness says something about their understanding, not about your worth.",
+        "today": "Try his exercise tomorrow morning, in your own words: “Today someone will probably be rude, ignore me or act superior.” It sounds negative, but it works the other way: when it happens, it lands as expected, not as a personal attack. And remember the second half: “no one can fix on me what is ugly.” Their behaviour stays theirs."
+      },
+      {
+        "id": "seneca-firmness-14",
+        "text": "He will do as Cato did when he was struck in the face; he did not flare up and revenge the outrage, he did not even pardon it, but ignored it, showing more magnanimity in not acknowledging it than if he had forgiven it.",
+        "original": "He will do as Cato did when he was struck in the face; he did not flare up and revenge the outrage, he did not even pardon it, but ignored it, showing more magnanimity in not acknowledging it than if he had forgiven it.",
+        "adapted": false,
+        "author": "Seneca",
+        "work": "On the Firmness of the Wise Man",
+        "reference": "14",
+        "translator": "Aubrey Stewart",
+        "source_url": "https://www.gutenberg.org/ebooks/64576",
+        "who_he_was": "Seneca was a Roman senator, writer and Stoic philosopher, and for years adviser to the emperor Nero. Before that, under the emperor Claudius, he had spent eight years in exile on Corsica. He knew public humiliation, court rivalries and powerful people’s contempt from close range.",
+        "why": "This short work is addressed to his friend Serenus, who was furious about the way the statesman Cato had been treated by his enemies. Seneca argues that a wise person cannot truly receive an insult, because nothing that matters to him can be touched by it. Then he asks: “what will the wise man do when he receives a cuff?” and answers with Cato, a Roman famous for his integrity, who was hit in public.",
+        "meaning": "To “flare up” is to explode in anger. “Magnanimity” means greatness of soul. Seneca describes three possible reactions: revenge, forgiveness, and a third, rarer one: treating the insult as not worth registering. Forgiving still admits that something was done to you. Ignoring it says: you don’t have the power to wound me.",
+        "today": "Not every disrespect deserves a response, not even a forgiving one. When someone takes a cheap shot, especially online or in a group, the strongest move is often to continue as if it never landed. No comeback, no long message, no “I’m not even mad.” Just carry on with your day. It isn’t weakness. It is the clearest sign that it didn’t reach you."
+      },
+      {
+        "id": "epictetus-enchiridion-28",
+        "text": "If any person was intending to put your body in the power of any man whom you fell in with on the way, you would be vexed; but that you put your understanding in the power of any man whom you meet, so that if he should revile you, it is disturbed and troubled, are you not ashamed at this?",
+        "original": "If any person was intending to put your body in the power of any man whom you fell in with on the way, you would be vexed; but that you put your understanding in the power of any man whom you meet, so that if he should revile you, it is disturbed and troubled, are you not ashamed at this?",
+        "adapted": false,
+        "author": "Epictetus",
+        "work": "Enchiridion",
+        "reference": "28",
+        "translator": "George Long",
+        "source_url": "https://www.gutenberg.org/ebooks/10661",
+        "who_he_was": "Epictetus taught at Nicopolis, in western Greece, after the emperor Domitian banished philosophers from Rome. His students were mostly young men from good families. He spoke to them bluntly, often with questions meant to sting, because he wanted them to change, not just to agree.",
+        "why": "Here he uses a simple comparison. Nobody would let a stranger they met on the road take control of their body. Yet we hand over our peace of mind to anyone: a stranger in traffic, a rude colleague, an anonymous account. As in much of the handbook, the point is to notice where you give away a power that belongs to you.",
+        "meaning": "“Fell in with on the way” means met by chance on the road. “Vexed” means upset. “Your understanding” is your mind, your inner state. Epictetus asks: why are you careful with your body and careless with your mind? If one sentence from a random person can ruin your day, you have put your mood in their hands.",
+        "today": "Count how many people today could ruin your mood with one sentence: a stranger, an ex, a coworker, a comment under a post. That list is the list of people you’ve given the keys to. Take one back. The next time it happens, say to yourself: “You don’t get to decide how my day goes.”"
+      }
+    ],
+    "actions": [
+      "Write down the last thing someone said that made you feel small. Next to it, write what is actually true about you. Keep the two apart.",
+      "The next time someone is rude, wait before you answer. Ten breaths, or ten minutes if it’s a message.",
+      "Pick one small disrespect today and let it pass with no reply at all. Notice that nothing bad happens."
+    ],
+    "question": "Whose opinion of you are you letting decide how you feel about yourself, and did you ever agree to give them that power?",
+    "closing": "They can treat you as less. Only you can agree to become less."
+  },
+  {
+    "id": "betrayal-and-lies",
+    "number": 3,
+    "title": "Betrayal & lies",
+    "card_subtitle": "When someone you trusted turns on you.",
+    "free": false,
+    "intro": "Betrayal hurts twice: once for what they did, and again for what it says about your judgment. The Stoics did not pretend people are good. They asked a harder question: what do you owe yourself after someone breaks your trust?",
+    "recognize": [
+      "You found out from someone else, and everyone knew before you.",
+      "They swore it was nothing, and it wasn’t nothing.",
+      "You keep asking yourself how you didn’t see it.",
+      "You helped them, and they used it against you."
+    ],
+    "quotes": [
+      {
+        "id": "marcus-meditations-9-42",
+        "text": "When you are offended with any man’s shameless conduct, immediately ask yourself, Is it possible, then, that shameless men should not be in the world? It is not possible. Do not, then, require what is impossible.",
+        "original": "When thou art offended with any man's shameless conduct, immediately ask thyself, Is it possible, then, that shameless men should not be in the world? It is not possible. Do not, then, require what is impossible.",
+        "adapted": true,
+        "adaptation_note": "“thou art” changed to “you are”, “thyself” to “yourself”.",
+        "author": "Marcus Aurelius",
+        "work": "Meditations",
+        "reference": "9.42",
+        "translator": "George Long",
+        "source_url": "https://www.gutenberg.org/ebooks/15877",
+        "who_he_was": "Marcus Aurelius knew betrayal at the highest level. In AD 175 Avidius Cassius, one of his most trusted generals, governor of the East, proclaimed himself emperor after a false report of Marcus’s death. The revolt collapsed within months. We don’t know whether this passage was written before or after, but Marcus spent his reign surrounded by people who could turn.",
+        "why": "This is the long passage that closes Book 9. Marcus goes through the people who wrong us, “the knave, and the faithless man,” and reminds himself not to be amazed. Then he turns it around: “when thou blamest a man as faithless or ungrateful, turn to thyself,” and asks whether he trusted someone whose character he already knew, or helped someone only in order to be paid back.",
+        "meaning": "“Shameless” means without a sense of shame. His point is almost mathematical: the world contains dishonest people. Being shocked every time you meet one is like being shocked that it rains. This doesn’t excuse them. It removes the second wound, the feeling that the universe has broken its rules just for you.",
+        "today": "When you catch yourself saying “I can’t believe they did this to me,” change it to “Of course someone, someday, would do this. Today it was them.” Then ask Marcus’s harder question, without beating yourself up: were there signs I ignored because I wanted to believe? The answer is information for next time, not a punishment."
+      },
+      {
+        "id": "seneca-letters-81-1",
+        "text": "You complain that you have met with an ungrateful person. If this is your first experience of that sort, you should offer thanks either to your good luck or to your caution.",
+        "original": "You complain that you have met with an ungrateful person. If this is your first experience of that sort, you should offer thanks either to your good luck or to your caution.",
+        "adapted": false,
+        "author": "Seneca",
+        "work": "Moral Letters to Lucilius",
+        "reference": "81.1",
+        "translator": "Richard M. Gummere",
+        "source_url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_81",
+        "who_he_was": "Seneca wrote this in the final years of his life, after decades at the imperial court. He had been Nero’s tutor and adviser. By the time of these letters, that relationship had broken down. Few people knew ingratitude on a larger scale.",
+        "why": "Lucilius has written to complain that someone he helped turned out ungrateful. Seneca answers with this dry opening, then makes a serious argument: the danger is that one betrayal makes you stop being generous. “If you wish to avoid such a danger, you will not confer benefits; and so, that benefits may not be lost with another man, they will be lost to yourself.”",
+        "meaning": "“Confer benefits” means doing good to others. Seneca is gently ironic: if this is the first time, you’ve been lucky. Ingratitude is common, not rare. And the real loss is not the favour they didn’t repay. The real loss would be if their betrayal turned you into someone who no longer helps anyone.",
+        "today": "Betrayal tempts you to close the shop: “never again, for anyone.” Seneca says that’s letting them take something more valuable than what they already took. Keep the lesson about this person. Don’t make everyone else pay for it. You can be more careful about who you help, without becoming someone who never helps."
+      },
+      {
+        "id": "marcus-meditations-12-17",
+        "text": "If it is not right, do not do it: if it is not true, do not say it.",
+        "original": "If it is not right, do not do it: if it is not true, do not say it.",
+        "adapted": false,
+        "author": "Marcus Aurelius",
+        "work": "Meditations",
+        "reference": "12.17",
+        "translator": "George Long",
+        "source_url": "https://www.gutenberg.org/ebooks/15877",
+        "who_he_was": "Marcus wrote Book 12, the last of the Meditations, probably in the final years of his life, while still on campaign. As emperor, he could have lied without consequences. Ancient historians such as Cassius Dio praised his integrity.",
+        "why": "This line stands almost alone in the text. The translator notes that the sentence after it is damaged in the manuscripts. Around it, Marcus keeps returning to simple rules for himself: look at things as they are, do what is just, don’t be pulled around by impressions. It reads like something he wrote to remember in a single glance.",
+        "meaning": "There is nothing to decode: two rules, eleven words each. What makes it strong is that it is addressed to himself, not to liars. When someone lies to you, the instinct is to focus on them. Marcus puts the attention back where you have control: your own actions and your own words.",
+        "today": "After being lied to, people often start lying back: about how fine they are, about what they know, about what they’re planning. Marcus says: don’t. Keep your own word clean, especially now. If you confront them, say only what is true, without exaggerating to win. Being the honest one is not naive. It is the only position no one can take from you."
+      },
+      {
+        "id": "marcus-meditations-7-71",
+        "text": "It is a ridiculous thing for a man not to fly from his own badness, which is indeed possible, but to fly from other men’s badness, which is impossible.",
+        "original": "It is a ridiculous thing for a man not to fly from his own badness, which is indeed possible, but to fly from other men's badness, which is impossible.",
+        "adapted": false,
+        "author": "Marcus Aurelius",
+        "work": "Meditations",
+        "reference": "7.71",
+        "translator": "George Long",
+        "source_url": "https://www.gutenberg.org/ebooks/15877",
+        "who_he_was": "Marcus was raised and trained for power from his teens by the emperor Antoninus Pius, who adopted him. He governed for nineteen years through war, plague and rebellion. The Meditations show a man who held himself to a far stricter standard than he held anyone else.",
+        "why": "Just before this, Marcus reminds himself that the gods put up with bad people for countless ages, while he, who will die soon, is already tired of enduring them, “and this too when thou art one of them.” This line is the conclusion: stop trying to escape from other people’s faults and work on your own.",
+        "meaning": "“Fly from” means run away from. Marcus points to a strange habit: we spend huge energy trying to avoid or control other people’s bad behaviour, which we cannot do, and very little on our own, which we can. He calls this “ridiculous,” a strong word for him. It’s not about blaming yourself for their betrayal. It’s about where your effort goes.",
+        "today": "After a betrayal, it’s easy to spend weeks analysing them: their motives, their excuses, what they’re saying now. Notice how much time that takes. Then give at least the same time to one thing in yourself you want to fix: trusting too fast, staying silent, needing approval. That work pays off. The other one never does."
+      }
+    ],
+    "actions": [
+      "Write the facts of what happened in five lines, without adjectives. Read it once. That’s the real size of it.",
+      "Decide one boundary with this person (less access, less information, or none) and keep it quietly, without announcing it.",
+      "Do one honest, kind thing for someone else today, to remind yourself who you are."
+    ],
+    "question": "What did this betrayal teach you about whom you trust, and how can you keep that lesson without letting it make you cold?",
+    "closing": "They broke their word. Keep yours."
+  },
+  {
+    "id": "critics-and-haters",
+    "number": 4,
+    "title": "Critics & haters",
+    "card_subtitle": "When people mock you, judge you, or want you to fail.",
+    "free": false,
+    "intro": "As soon as you try to become better, someone will laugh. Old friends, relatives, strangers online. The Stoics expected this. Epictetus even told his students to prepare for it in advance.",
+    "recognize": [
+      "You started something new and people you know started joking about it.",
+      "A comment from a stranger stayed in your head all day.",
+      "Someone is waiting for you to fail, and you can feel it.",
+      "You hesitate before posting or sharing because of what “they” will say."
+    ],
+    "quotes": [
+      {
+        "id": "epictetus-enchiridion-22",
+        "text": "If you desire philosophy, prepare yourself from the beginning to be ridiculed, to expect that many will sneer at you, and say, He has all at once returned to us as a philosopher; and whence does he get this supercilious look for us?",
+        "original": "If you desire philosophy, prepare yourself from the beginning to be ridiculed, to expect that many will sneer at you, and say, He has all at once returned to us as a philosopher; and whence does he get this supercilious look for us?",
+        "adapted": false,
+        "author": "Epictetus",
+        "work": "Enchiridion",
+        "reference": "22",
+        "translator": "George Long",
+        "source_url": "https://www.gutenberg.org/ebooks/10661",
+        "who_he_was": "Epictetus taught young men who would go back home after their studies, to families and towns that had known them before. He was speaking from experience: a former slave, lame (ancient sources say his leg was injured), teaching philosophy. He had heard every kind of mockery.",
+        "why": "This section is a warning to students about what happens when they return home changed. People will say: look at him, suddenly a philosopher. Epictetus continues: “Do you not show a supercilious look; but hold on to the things which seem to you best,” and promises that “these men who first ridiculed will afterwards admire you; but if you shall have been overpowered by them, you will bring on yourself double ridicule.”",
+        "meaning": "“Ridiculed” means mocked. To “sneer” is to smile with contempt. “Supercilious” means arrogant, looking down on others. Two lessons in one: expect mockery when you change, and don’t answer it with arrogance. Just keep going. If you quit because of them, they laugh twice: once at the attempt and once at the quitting.",
+        "today": "Starting the gym, quitting drinking, studying, building something, posting your work: someone will make a joke. Expect it, so it doesn’t surprise you. Don’t lecture them and don’t act superior. Keep showing up. In a year, the same people often ask how you did it."
+      },
+      {
+        "id": "epictetus-enchiridion-33",
+        "text": "If a man has reported to you, that a certain person speaks ill of you, do not make any defence (answer) to what has been told you; but reply, The man did not know the rest of my faults, for he would not have mentioned these only.",
+        "original": "If a man has reported to you, that a certain person speaks ill of you, do not make any defence (answer) to what has been told you; but reply, The man did not know the rest of my faults, for he would not have mentioned these only.",
+        "adapted": false,
+        "author": "Epictetus",
+        "work": "Enchiridion",
+        "reference": "33",
+        "translator": "George Long",
+        "source_url": "https://www.gutenberg.org/ebooks/10661",
+        "who_he_was": "Epictetus lived to old age at Nicopolis, teaching a steady stream of students. He owned very little and cared nothing for status. With nothing to protect, not even his reputation, he was very hard to hurt.",
+        "why": "Section 33 is a long list of practical rules for daily life: how to speak, how to behave at dinners, how to handle reputation. In the middle comes this one. Someone brings you gossip: “you know what so-and-so said about you?” Epictetus says: don’t defend yourself. Answer with humour.",
+        "meaning": "“(Answer)” is the translator’s note explaining “defence.” The reply is clever: instead of denying, you agree and go further. Yes, I have faults, more than he knows. It removes all the power from the criticism, because you can’t humiliate someone who has already admitted to being imperfect. And it ends the conversation.",
+        "today": "When someone tells you what’s being said about you, notice the urge to explain, prove and correct. Most of the time, that urge feeds the drama. Try Epictetus’s answer, or your version of it: “Honestly, he went easy on me.” Then change the subject. Your actions over time will answer better than any defence."
+      },
+      {
+        "id": "epictetus-enchiridion-42",
+        "text": "When any person treats you ill or speaks ill of you, remember that he does this or says this because he thinks that it is his duty.",
+        "original": "When any person treats you ill or speaks ill of you, remember that he does this or says this because he thinks that it is his duty.",
+        "adapted": false,
+        "author": "Epictetus",
+        "work": "Enchiridion",
+        "reference": "42",
+        "translator": "George Long",
+        "source_url": "https://www.gutenberg.org/ebooks/10661",
+        "who_he_was": "Epictetus’s teacher, Musonius Rufus, was a Stoic who was himself exiled by Nero. From him Epictetus learned that philosophy is practice, not talk. His own lessons, as recorded by Arrian, keep coming back to one skill: understanding why people act the way they do.",
+        "why": "The section continues: “It is not possible then for him to follow that which seems right to you, but that which seems right to himself. Accordingly if he is wrong in his opinion, he is the person who is hurt.” It ends with a short phrase to repeat whenever someone attacks you: “It seemed so to him.”",
+        "meaning": "“Treats you ill” means treats you badly. “His duty” here means what he believes is right. Even critics who are unfair usually think they are right. They act on their own view of things, not yours. If their view is wrong, they are the ones living with a mistake. Seeing that turns anger into something closer to calm.",
+        "today": "When you read a harsh comment or hear an unfair judgment, try the phrase: “It seemed so to him.” It doesn’t mean they’re right. It means you understand that from where they stand, it looked that way. You can learn from criticism that’s useful and leave the rest with them. Their mistake is not your job to carry."
+      },
+      {
+        "id": "marcus-meditations-11-13",
+        "text": "Suppose any man shall despise me. Let him look to that himself. But I will look to this, that I be not discovered doing or saying anything deserving of contempt.",
+        "original": "Suppose any man shall despise me. Let him look to that himself. But I will look to this, that I be not discovered doing or saying anything deserving of contempt.",
+        "adapted": false,
+        "author": "Marcus Aurelius",
+        "work": "Meditations",
+        "reference": "11.13",
+        "translator": "George Long",
+        "source_url": "https://www.gutenberg.org/ebooks/15877",
+        "who_he_was": "As emperor, Marcus was criticised constantly: by senators, by rivals, by people who mocked his love of philosophy. His notebook never complains about them by name. It only records how he chose to respond.",
+        "why": "The passage continues: “Shall any man hate me? Let him look to it. But I will be mild and benevolent towards every man, and ready to show even him his mistake, not reproachfully.” It sits two passages before the one on “wolfish friendship” (chapter 1 of this handbook), in a part of Book 11 where Marcus keeps thinking about how to deal with people.",
+        "meaning": "“Despise” means look down on. “Let him look to that himself” means: that’s his problem. Marcus splits the situation in two. Their contempt is their business. His business is to make sure the contempt is undeserved. This is not indifference. It is a clear division of responsibility.",
+        "today": "When someone hates on you, ask only one question: did I actually do something wrong here? If yes, fix it, quietly. If no, then their opinion is theirs to manage. You don’t need to convince them, reply, or check their profile. Your job is to keep giving them nothing true to say."
+      }
+    ],
+    "actions": [
+      "Mute or unfollow one account or person whose opinions keep ruining your day. You don’t owe anyone your attention.",
+      "Write down one criticism you’ve received that is actually useful. Do one small thing about it this week.",
+      "Keep going with the thing they laughed at: do today’s piece of it, even if small."
+    ],
+    "question": "If nobody could ever see what you do, would you still do it, and does their laughter really change the answer?",
+    "closing": "Let them talk. Give them nothing true to say."
+  },
+  {
+    "id": "what-people-think",
+    "number": 5,
+    "title": "What people think of you",
+    "card_subtitle": "When their opinion starts to run your life.",
+    "free": false,
+    "intro": "Most of us live for an audience we can’t even name. We edit our words, our clothes, our plans, imagining what “people” will think. Marcus Aurelius, the most watched man in the Roman world, found this habit strange.",
+    "recognize": [
+      "You rewrite a message five times so it doesn’t sound wrong.",
+      "You check who viewed your story more than you’d admit.",
+      "You chose something (a study, a job, a look) mostly because of how it would seem.",
+      "You can’t enjoy something unless someone else sees it."
+    ],
+    "quotes": [
+      {
+        "id": "marcus-meditations-12-4",
+        "text": "I have often wondered how it is that every man loves himself more than all the rest of men, but yet sets less value on his own opinion of himself than on the opinion of others.",
+        "original": "I have often wondered how it is that every man loves himself more than all the rest of men, but yet sets less value on his own opinion of himself than on the opinion of others.",
+        "adapted": false,
+        "author": "Marcus Aurelius",
+        "work": "Meditations",
+        "reference": "12.4",
+        "translator": "George Long",
+        "source_url": "https://www.gutenberg.org/ebooks/15877",
+        "who_he_was": "Marcus was emperor of the largest state in the Western world. His face was on every coin. Statues of him stood across three continents. Few people in history have been more looked at, praised and judged. These words come from his private notebook, written near the end of his life.",
+        "why": "Marcus continues with a test: if a god told a man to think nothing he wouldn’t immediately say out loud, “he could not endure it even for a single day. So much more respect have we to what our neighbors shall think of us than to what we shall think of ourselves.” He is not preaching. He is puzzled by a contradiction he sees in himself too.",
+        "meaning": "The contradiction is simple. We love ourselves most. Yet we trust others’ opinion of us more than our own. We know our intentions, our efforts, our history; they see a few seconds. Still, their verdict weighs more. Marcus doesn’t call this a sin. He calls it strange, and invites you to notice how strange it is.",
+        "today": "Next time you’re worried about how something looks, ask: what do I think of it? Do I believe this choice is good? If the answer is yes, that opinion comes from the person with the most information. Give it at least as much weight as the imagined opinion of people who know you far less."
+      },
+      {
+        "id": "marcus-meditations-4-18",
+        "text": "How much trouble he avoids who does not look to see what his neighbor says or does or thinks, but only to what he does himself, that it may be just and pure.",
+        "original": "How much trouble he avoids who does not look to see what his neighbor says or does or thinks, but only to what he does himself, that it may be just and pure;",
+        "adapted": false,
+        "author": "Marcus Aurelius",
+        "work": "Meditations",
+        "reference": "4.18",
+        "translator": "George Long",
+        "source_url": "https://www.gutenberg.org/ebooks/15877",
+        "who_he_was": "Marcus grew up at the imperial court, adopted at seventeen into the family of the emperor Antoninus Pius. From then on he lived under constant observation: by courtiers, senators, soldiers and historians. He kept this notebook in Greek, the language of philosophy, for himself alone.",
+        "why": "Book 4 is full of short reminders to himself about time and attention. Just before this, he writes: “Do not act as if thou wert going to live ten thousand years.” Right after, he warns against chasing fame after death. The thread is clear: life is short, so don’t spend it watching other people.",
+        "meaning": "“Neighbor” here means anyone around you. “Just and pure” means fair and honest. Marcus counts the cost of watching others: “trouble.” Comparing, guessing what they think, reacting to what they do. All of that is energy that doesn’t improve your life at all. The alternative is to keep your eyes on your own work.",
+        "today": "Notice how often today you check what others are saying, doing or thinking: their posts, their opinions, the group chat. Each time, ask: is my own work just and honest right now? That’s the only page you’re responsible for. Try one full hour today without checking anyone else at all."
+      },
+      {
+        "id": "epictetus-enchiridion-13",
+        "text": "If you would improve, submit to be considered without sense and foolish with respect to externals.",
+        "original": "If you would improve, submit to be considered without sense and foolish with respect to externals.",
+        "adapted": false,
+        "author": "Epictetus",
+        "work": "Enchiridion",
+        "reference": "13",
+        "translator": "George Long",
+        "source_url": "https://www.gutenberg.org/ebooks/10661",
+        "who_he_was": "Epictetus taught that the only things truly ours are our judgments and choices. Money, status, reputation he called “externals”: things outside us. His own life proved the point: a slave who became more respected than many of the rich men who visited his school.",
+        "why": "The section goes on: “Wish to be considered to know nothing; and if you shall seem to some to be a person of importance, distrust yourself.” His reason: it is very hard to care about your character and about your image at the same time. If you focus on one, you will neglect the other.",
+        "meaning": "“Submit to” means accept. “Without sense” means foolish. “With respect to externals” means about outside things: what you own, how you look, what status you have. If you want to grow, accept looking a bit foolish to people who measure life by those things. You cannot both grow and keep looking cool to everyone.",
+        "today": "Growth often looks strange from outside: leaving the party early, saying no to the plan, admitting you don’t know, asking the “stupid” question. Choose one thing today where you accept looking a little foolish for something you know is right. Notice that the embarrassment passes faster than you expected."
+      },
+      {
+        "id": "epictetus-enchiridion-23",
+        "text": "If it should ever happen to you to be turned to externals in order to please some person, you must know that you have lost your purpose in life.",
+        "original": "If it should ever happen to you to be turned to externals in order to please some person, you must know that you have lost your purpose in life.",
+        "adapted": false,
+        "author": "Epictetus",
+        "work": "Enchiridion",
+        "reference": "23",
+        "translator": "George Long",
+        "source_url": "https://www.gutenberg.org/ebooks/10661",
+        "who_he_was": "Epictetus spent his youth having to please a master to survive. Once free, he refused to please anyone at the cost of his principles. Tradition says he lived with very little, by choice. Pleasing others was something he knew, and had chosen to leave behind.",
+        "why": "This follows directly after his warning about being mocked (section 22). Having told students to ignore ridicule, he now names the opposite danger: changing yourself to get approval. He ends: “if you wish to seem also to any person to be a philosopher, appear so to yourself, and you will be able to do this.”",
+        "meaning": "“Turned to externals” means turning your attention to outside things: image, approval, status. “Your purpose” means the direction you chose for your life. The moment you start shaping yourself to please someone, you have stopped steering. And the cure he gives: be what you want to be in your own eyes first.",
+        "today": "Look at one decision you’re making right now: what to wear, what to post, what to study, who to date. Ask honestly: am I doing this for me, or to be seen a certain way by someone? If it’s for them, you don’t have to change everything today. Just name it. Naming it is how you take the wheel back."
+      }
+    ],
+    "actions": [
+      "For one day, post nothing and check no one. Notice what you actually want to do when nobody is watching.",
+      "Write down one thing you’re doing only for how it looks. Decide whether to keep doing it.",
+      "Do one small thing today you believe in, that nobody will see or praise."
+    ],
+    "question": "If nobody could ever know about your choices, what would you change in your life tomorrow?",
+    "closing": "Their opinion is weather. Your character is the climate."
+  }
+]

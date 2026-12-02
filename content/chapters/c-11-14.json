@@ -1,0 +1,340 @@
+[
+  {
+    "id": "failure",
+    "number": 11,
+    "title": "Failure",
+    "card_subtitle": "When you failed, and the shame won’t leave.",
+    "free": false,
+    "intro": "Failure hurts twice: the loss itself, and the voice afterwards that says it proves something about you. The Stoics expected to fail. What they cared about was the next step: the return.",
+    "recognize": [
+      "You keep replaying the mistake, frame by frame.",
+      "You’re avoiding people because you’re ashamed.",
+      "You told everyone you would do it, and you didn’t.",
+      "Part of you wants to quit so you can never fail like this again."
+    ],
+    "quotes": [
+      {
+        "id": "marcus-meditations-5-9",
+        "text": "Be not disgusted, nor discouraged, nor dissatisfied, if you do not succeed in doing everything according to right principles, but when you have failed, return back again.",
+        "original": "Be not disgusted, nor discouraged, nor dissatisfied, if thou dost not succeed in doing everything according to right principles, but when thou hast failed, return back again,",
+        "adapted": true,
+        "adaptation_note": "“thou dost” changed to “you do”, “thou hast” to “you have”; the sentence continues in the original.",
+        "author": "Marcus Aurelius",
+        "work": "Meditations",
+        "reference": "5.9",
+        "translator": "George Long",
+        "source_url": "https://www.gutenberg.org/ebooks/15877",
+        "who_he_was": "Marcus wrote this as one of the most admired rulers in history, and his notebook is full of his own failures: temper, impatience, laziness in the morning, wanting praise. The Meditations are not the diary of a man who had arrived. They are the diary of a man who kept coming back.",
+        "why": "He continues: “and be content if the greater part of what thou doest is consistent with man’s nature, and love this to which thou returnest; and do not return to philosophy as if she were a master, but act like those who have sore eyes and apply a bit of sponge and egg.” Philosophy, for him, was medicine, not punishment.",
+        "meaning": "“Disgusted” here means fed up with yourself. “Right principles” means the standards you’ve chosen. Marcus lists the three reactions to failure that make things worse: self-disgust, discouragement, dissatisfaction. Then he gives the only thing that matters: return. Not perfection. Return. And be content if most of what you do is right.",
+        "today": "You failed. Fine. What’s the smallest way to return today? One page, one workout, one honest conversation, one hour of work. Don’t try to repay the whole failure at once. And measure yourself the way Marcus did: by the “greater part,” not by the worst day."
+      },
+      {
+        "id": "epictetus-enchiridion-5",
+        "text": "It is the act of an ill-instructed man to blame others for his own bad condition; it is the act of one who has begun to be instructed, to lay the blame on himself; and of one whose instruction is completed, neither to blame another, nor himself.",
+        "original": "It is the act of an ill-instructed man to blame others for his own bad condition; it is the act of one who has begun to be instructed, to lay the blame on himself; and of one whose instruction is completed, neither to blame another, nor himself.",
+        "adapted": false,
+        "author": "Epictetus",
+        "work": "Enchiridion",
+        "reference": "5",
+        "translator": "George Long",
+        "source_url": "https://www.gutenberg.org/ebooks/10661",
+        "who_he_was": "Epictetus taught students who were just beginning. He was patient with mistakes and impatient with excuses. Arrian recorded him as someone who would rather shake a student awake than comfort him to sleep.",
+        "why": "Section 5 opens with one of the most famous lines in Stoicism: “Men are disturbed not by the things which happen, but by the opinions about the things.” Then: “when then we are impeded, or disturbed, or grieved, let us never blame others, but ourselves—that is, our opinions.” Our line describes three stages of growth.",
+        "meaning": "“Ill-instructed” means untaught. Stage one: it’s everyone else’s fault. Stage two: it’s all my fault, and I hate myself for it. Stage three: no blame at all, only understanding and correction. Many people get stuck in stage two and think it’s maturity. Epictetus says it’s only the middle of the road.",
+        "today": "Notice which stage you’re in about this failure. If you’re blaming others: what part was yours? If you’re punishing yourself: what would you tell a friend who made the same mistake? Then move to stage three: no blame, just one clear sentence. “Next time I will do ___ differently.”"
+      },
+      {
+        "id": "seneca-on-anger-3-36",
+        "text": "The spirit ought to be brought up for examination daily.",
+        "original": "The spirit ought to be brought up for examination daily.",
+        "adapted": false,
+        "author": "Seneca",
+        "work": "On Anger",
+        "reference": "3.36",
+        "translator": "Aubrey Stewart",
+        "source_url": "https://www.gutenberg.org/ebooks/64576",
+        "who_he_was": "Seneca was a man of huge success and real failures. He was exiled for eight years, was later accused by his enemies of hypocrisy because of his enormous wealth, and served an emperor who became a tyrant. He did not write as someone who had never got it wrong.",
+        "why": "Near the end of On Anger, Seneca describes a habit he took from the philosopher Sextius, who asked himself every night: “What bad habit of yours have you cured to-day? what vice have you checked? in what respect are you better?” Seneca says he does the same: when the lamp is taken away and his wife, “who knows my habit,” has gone quiet, he reviews his whole day.",
+        "meaning": "“The spirit” here means your mind, your inner self. Seneca’s practice is a private, daily review: not to torture yourself, but to learn. He even writes the words he uses with himself: “I pardon you this time: see that you never do that any more.” Honest, specific, and kind.",
+        "today": "Tonight, before you sleep, take two minutes. What went wrong today? What went right? What will I do differently tomorrow? Write three short lines. End the way Seneca did, with a pardon: “I pardon you this time.” A daily review turns one big failure into many small lessons."
+      },
+      {
+        "id": "marcus-meditations-10-16",
+        "text": "No longer talk at all about the kind of man that a good man ought to be, but be such.",
+        "original": "No longer talk at all about the kind of man that a good man ought to be, but be such.",
+        "adapted": false,
+        "author": "Marcus Aurelius",
+        "work": "Meditations",
+        "reference": "10.16",
+        "translator": "George Long",
+        "source_url": "https://www.gutenberg.org/ebooks/15877",
+        "who_he_was": "Marcus had studied philosophy since boyhood, with some of the best teachers in Rome. He could have talked about virtue forever. In the later books of the Meditations, he grows impatient with himself: less theory, more action.",
+        "why": "Just before this, Marcus tells himself to “live as on a mountain”: simply, honestly, the same everywhere, so that people can see a real human being living according to nature. This line follows as a blunt order to himself. The talking phase is over.",
+        "meaning": "“Be such” means be that kind of person. After a failure, it’s tempting to make big speeches to yourself (new plans, new rules, new apps) about who you will become. Marcus cuts it short. Stop describing the person you want to be. Act like them, today, in one small thing.",
+        "today": "Skip the comeback speech. Don’t announce your new plan. Pick one action the person you want to be would do today, and do it before tonight. Then do it again tomorrow. Nobody needs to know. The talk is optional. The doing is the whole thing."
+      }
+    ],
+    "actions": [
+      "Write one sentence: “Next time I will do ___ differently.” Nothing else.",
+      "Do the smallest possible version of the thing you failed at, today.",
+      "Tonight, review the day in three lines, and end with: “I pardon you this time.”"
+    ],
+    "question": "What would you say to a friend who failed exactly the way you did, and why don’t you say it to yourself?",
+    "closing": "Falling is not the story. Returning is."
+  },
+  {
+    "id": "loneliness",
+    "number": 12,
+    "title": "Loneliness",
+    "card_subtitle": "When you feel alone, unseen, or misunderstood.",
+    "free": false,
+    "intro": "You can be lonely in an empty room, and lonelier in a full one. The Stoics thought about both kinds. They taught that you can build a place inside yourself to rest in, and that this makes you better company for others, not less.",
+    "recognize": [
+      "You’re surrounded by people and nobody really knows you.",
+      "Weekends are the hardest part of the week.",
+      "You feel like nobody gets what you’re trying to do.",
+      "You stay on your phone just to feel less alone."
+    ],
+    "quotes": [
+      {
+        "id": "epictetus-discourses-3-13",
+        "text": "For because a man is alone, he is not for that reason also solitary; just as though a man is among numbers, he is not therefore not solitary.",
+        "original": "For because a man is alone, he is not for that reason also solitary; just as though a man is among numbers, he is not therefore not solitary.",
+        "adapted": false,
+        "author": "Epictetus",
+        "work": "Discourses",
+        "reference": "3.13",
+        "translator": "George Long",
+        "source_url": "https://en.wikisource.org/wiki/The_Discourses_of_Epictetus;_with_the_Encheiridion_and_Fragments/Book_3/Chapter_13",
+        "who_he_was": "Epictetus was forced out of Rome and rebuilt his life in a small city in western Greece, far from where he had grown up. Tradition says he lived alone for a long time, and only late in life took in a child who would otherwise have been abandoned, and a woman to help raise him.",
+        "why": "The chapter is called “What solitude is, and what kind of person a solitary man is.” It begins: “Solitude is a certain condition of a helpless man.” Then he gives an example: when we lose a brother, a son or a friend, “we say that we are left solitary, though we are often in Rome, though such a crowd meet us.”",
+        "meaning": "“Solitary” here means lonely, cut off. Epictetus separates two things: being alone (a fact about how many people are around) and being lonely (a feeling of helplessness, of having no one to lean on). They don’t always go together. You can be alone and at peace, and in a crowd and deeply lonely.",
+        "today": "Notice which one you’re feeling: alone, or lonely? If you’re alone, you can learn to be good company to yourself: a walk, a book, a project. If you’re lonely, the cure isn’t just more people around you. It’s one real connection. One honest conversation is worth more than a full room."
+      },
+      {
+        "id": "marcus-meditations-4-3",
+        "text": "It is in your power whenever you shall choose to retire into yourself. For nowhere either with more quiet or more freedom from trouble does a man retire than into his own soul.",
+        "original": "it is in thy power whenever thou shalt choose to retire into thyself. For nowhere either with more quiet or more freedom from trouble does a man retire than into his own soul,",
+        "adapted": true,
+        "adaptation_note": "“thy / thou shalt / thyself” changed to “your / you shall / yourself”; the sentence continues in the original.",
+        "author": "Marcus Aurelius",
+        "work": "Meditations",
+        "reference": "4.3",
+        "translator": "George Long",
+        "source_url": "https://www.gutenberg.org/ebooks/15877",
+        "who_he_was": "For years Marcus lived in military camps far from Rome, from his family and from the friends he had grown up with. As emperor, he was surrounded by people every hour, and still deeply alone in his position. The Meditations were, in a sense, the only conversation where he could be completely honest.",
+        "why": "The passage opens: “Men seek retreats for themselves, houses in the country, sea-shores, and mountains; and thou too art wont to desire such things very much.” Marcus admits he wants to escape too. Then he says the best retreat is always available, inside, and ends: “Constantly then give to thyself this retreat, and renew thyself.”",
+        "meaning": "“Retire” here means withdraw, go to rest. A “retreat” is a quiet place to recover. Marcus isn’t telling you to cut people off. He is telling you that you can build a quiet place in your own mind, one you can visit anytime, without needing a trip, a person or a perfect moment.",
+        "today": "Build your retreat on purpose: five minutes today with no phone, no music, no input. Sit, walk, breathe. Think of a few short sentences that steady you (Marcus says to keep them “brief and fundamental”). Loneliness feels lighter when you have somewhere to go inside yourself."
+      },
+      {
+        "id": "seneca-letters-7-8",
+        "text": "Withdraw into yourself, as far as you can. Associate with those who will make a better man of you. Welcome those whom you yourself can improve.",
+        "original": "Withdraw into yourself, as far as you can. Associate with those who will make a better man of you. Welcome those whom you yourself can improve.",
+        "adapted": false,
+        "author": "Seneca",
+        "work": "Moral Letters to Lucilius",
+        "reference": "7.8",
+        "translator": "Richard M. Gummere",
+        "source_url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_7",
+        "who_he_was": "Seneca spent his last years largely withdrawn from public life, after leaving Nero’s court. He had chosen solitude after a life spent in crowds, and found that it changed his relationships too: these letters show him investing deeply in one friendship.",
+        "why": "Letter 7 is titled “On crowds.” Seneca warns Lucilius that mixing with the crowd makes us worse, and that “you should not copy the bad simply because they are many, nor should you hate the many because they are unlike you.” Then come these three short instructions. He adds: “The process is mutual; for men learn while they teach.”",
+        "meaning": "Three steps, in order. First, have a life inside yourself. Second, choose company that lifts you. Third, offer your company to people you can help. Loneliness often comes from waiting for the right people to find us. Seneca says: go toward people who raise you, and toward people you can raise.",
+        "today": "Write two names. One person who makes you better (and reach out today). One person you could help: someone younger, newer, or going through something you’ve been through (and offer them something small). Connection grows fastest when it goes in both directions."
+      },
+      {
+        "id": "marcus-meditations-6-39",
+        "text": "Adapt yourself to the things with which your lot has been cast: and the men among whom you have received your portion, love them, but do it truly.",
+        "original": "Adapt thyself to the things with which thy lot has been cast: and the men among whom thou hast received thy portion, love them, but do it truly [sincerely].",
+        "adapted": true,
+        "adaptation_note": "“thyself / thy / thou hast” changed to “yourself / your / you have”; Long’s gloss “[sincerely]” is left out.",
+        "author": "Marcus Aurelius",
+        "work": "Meditations",
+        "reference": "6.39",
+        "translator": "George Long",
+        "source_url": "https://www.gutenberg.org/ebooks/15877",
+        "who_he_was": "Marcus didn’t choose the people around him: his family was arranged by an emperor, his colleagues by politics, his companions by war. Many were people he wouldn’t have picked. His notebook keeps returning to the same task: to love them anyway, sincerely.",
+        "why": "This line comes in a part of Book 6 where Marcus reflects on how everything is connected: “all things are implicated with one another.” If we are all parts of one whole, then the people near us are not random. They are where we are meant to practise being human.",
+        "meaning": "“Lot” and “portion” both mean your share in life, what you were given. Marcus asks two things: accept the circumstances you’re in, and love the people actually near you, not ideal people you haven’t met. And do it truly: not as a performance, not out of duty, but sincerely.",
+        "today": "Loneliness sometimes comes from waiting for the perfect people. Look at the imperfect ones already around you: a classmate, a coworker, a neighbour, a cousin. Choose one and show real interest today: ask a question and listen to the answer. You may find more connection close by than you thought."
+      }
+    ],
+    "actions": [
+      "Send one message to someone who makes you better. No reason needed.",
+      "Spend five minutes alone today with no phone, and notice what comes up.",
+      "Ask one person around you a real question today, and really listen to the answer."
+    ],
+    "question": "Are you waiting for the right people to find you, or are you walking toward them?",
+    "closing": "Learn to be good company for yourself. Then you’ll be better company for others."
+  },
+  {
+    "id": "nobody-sees-it-yet",
+    "number": 13,
+    "title": "You’re working hard and nobody sees it yet",
+    "card_subtitle": "When the work is real but the results aren’t here yet.",
+    "free": false,
+    "intro": "The hardest stretch is the one in the middle: you’ve started, you’re consistent, and nothing shows yet. No applause, no numbers, no proof. The Stoics had a lot to say about doing the work without needing an audience.",
+    "recognize": [
+      "You’re putting in the hours, and nobody notices.",
+      "Everyone your age seems further ahead.",
+      "Some mornings you just don’t feel like it.",
+      "You wonder whether you should quit while you’re still behind."
+    ],
+    "quotes": [
+      {
+        "id": "marcus-meditations-5-1",
+        "text": "In the morning when you rise unwillingly, let this thought be present: I am rising to the work of a human being.",
+        "original": "In the morning when thou risest unwillingly, let this thought be present,--I am rising to the work of a human being.",
+        "adapted": true,
+        "adaptation_note": "“thou risest” changed to “you rise”; Long’s “,--” punctuation shown as a colon.",
+        "author": "Marcus Aurelius",
+        "work": "Meditations",
+        "reference": "5.1",
+        "translator": "George Long",
+        "source_url": "https://www.gutenberg.org/ebooks/15877",
+        "who_he_was": "The most powerful man in the world also struggled to get out of bed. That is what makes this line so human. Marcus wrote it on campaign, in cold military camps along the Danube, where every morning meant more war he had not chosen.",
+        "why": "This is the opening of Book 5. Marcus argues with himself: “Or have I been made for this, to lie in the bed-clothes and keep myself warm?—But this is more pleasant.” Then he points to nature: “Dost thou not see the little plants, the little birds, the ants, the spiders, the bees working together to put in order their several parts of the universe?”",
+        "meaning": "“Unwillingly” means without wanting to. Marcus doesn’t pretend motivation will come. He replaces the feeling with a reason: I’m getting up to do the work of a human being. Not for applause. Not because I feel like it. Because this is what I’m for. Purpose does the job that mood can’t.",
+        "today": "On the mornings you don’t feel like it, don’t wait to feel like it. Say Marcus’s sentence, in your own words: “I’m getting up to do my work.” Then do only the first ten minutes. Motivation usually arrives after you start, not before. Marcus knew it, and he wrote it down so he wouldn’t forget."
+      },
+      {
+        "id": "epictetus-discourses-1-15",
+        "text": "If you say to me now that you want a fig, I will answer to you that it requires time: let it flower first, then put forth fruit, and then ripen.",
+        "original": "If you say to me now that you want a fig, I will answer to you that it requires time: let it flower first, then put forth fruit, and then ripen.",
+        "adapted": false,
+        "author": "Epictetus",
+        "work": "Discourses",
+        "reference": "1.15",
+        "translator": "George Long",
+        "source_url": "https://en.wikisource.org/wiki/The_Discourses_of_Epictetus;_with_the_Encheiridion_and_Fragments/Book_1/Chapter_15",
+        "who_he_was": "Epictetus went from slave to student to one of the most famous teachers in the Roman world. None of it happened quickly. He studied for years under Musonius Rufus, was exiled from Rome, and built his school slowly in a small city far from the capital.",
+        "why": "A man comes to Epictetus asking how to stay calm even though his brother is angry with him. He wants a quick fix. Epictetus answers: “Nothing great,” he says, “is produced suddenly, since not even the grape or the fig is.” Then this line, and he ends: “would you possess the fruit of a man’s mind in so short a time and so easily? Do not expect it.”",
+        "meaning": "The image is from farming. A fig tree first flowers, then the fruit forms, then it ripens. You can’t skip steps, and shouting at the tree doesn’t help. Anything worth having (a skill, a body, a business, a calm mind) grows in stages. The stage with no visible fruit is not failure. It is flowering.",
+        "today": "Write down where you are in your own process: flowering, fruit forming, or ripening? Most people quit in the flowering stage, because nothing visible has appeared yet. If you’re there, that’s normal. Your job today is not to produce the fig. It’s to keep the tree alive."
+      },
+      {
+        "id": "marcus-meditations-5-6",
+        "text": "A man when he has done a good act does not call out for others to come and see, but he goes on to another act, as a vine goes on to produce again the grapes in season.",
+        "original": "a man when he has done a good act does not call out for others to come and see, but he goes on to another act, as a vine goes on to produce again the grapes in season.",
+        "adapted": false,
+        "author": "Marcus Aurelius",
+        "work": "Meditations",
+        "reference": "5.6",
+        "translator": "George Long",
+        "source_url": "https://www.gutenberg.org/ebooks/15877",
+        "who_he_was": "Marcus did much of his work out of sight: long nights hearing legal cases, dull administration, years on remote frontiers. Ancient historians note that he worked hard at the routine business of government. Most of it nobody applauded.",
+        "why": "Marcus describes three kinds of people who do good. One expects payment. One keeps a mental note of what you owe him. The third is “like a vine which has produced grapes, and seeks for nothing more after it has once produced its proper fruit.” He compares this person to a horse that has run, a dog that has tracked, a bee that has made honey.",
+        "meaning": "“In season” means at the right time. A vine doesn’t ask for applause after producing grapes. It just produces again next year. Marcus says that good work should work like that: done because it’s what you do, not to be watched. The need for recognition is what makes unseen work feel unbearable.",
+        "today": "Notice how often you check for reactions: views, likes, comments, someone noticing. Each check moves your attention from the work to the audience. Today, do one piece of work and don’t show it to anyone. Just move on to the next piece. That is what being a vine feels like."
+      },
+      {
+        "id": "seneca-letters-1-2",
+        "text": "Lay hold of to-day’s task, and you will not need to depend so much upon to-morrow’s.",
+        "original": "Lay hold of to-day's task, and you will not need to depend so much upon to-morrow's.",
+        "adapted": false,
+        "author": "Seneca",
+        "work": "Moral Letters to Lucilius",
+        "reference": "1.2",
+        "translator": "Richard M. Gummere",
+        "source_url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_1",
+        "who_he_was": "Seneca wrote over 120 letters to Lucilius in roughly the last three years of his life, as well as other works, while knowing his time was limited. The letters themselves are proof of steady, daily work: one letter, one lesson, again and again.",
+        "why": "This is from the very first letter of the collection, titled “On saving time.” Seneca begins: “Set yourself free for your own sake; gather and save your time.” Then he tells Lucilius to “hold every hour in your grasp.” Right after our line he adds: “While we are postponing, life speeds by.”",
+        "meaning": "“Lay hold of” means grab, take firmly. When you feel behind, the temptation is to make huge plans for tomorrow. Seneca says the opposite: take today’s task seriously, and tomorrow will need to carry less. Progress is not one big jump. It is today’s piece, done properly, again and again.",
+        "today": "Forget the five-year plan for a moment. What is today’s task, the one piece that, done properly, moves you forward? Write it down. Do it before anything else. Tomorrow, repeat. People who seem to make sudden progress are usually people who did today’s task for a very long time."
+      }
+    ],
+    "actions": [
+      "Write today’s one task on a piece of paper. Do it before you open any app.",
+      "Do one piece of work today and show it to nobody.",
+      "On a hard morning, do just the first ten minutes. Decide about the rest after."
+    ],
+    "question": "If nobody ever noticed your work, would you still believe it was worth doing?",
+    "closing": "The fig takes time. Keep the tree alive."
+  },
+  {
+    "id": "going-well",
+    "number": 14,
+    "title": "Things are finally going well",
+    "card_subtitle": "When life is good and you’re afraid of losing it.",
+    "free": false,
+    "intro": "Good times bring their own trouble: fear of losing it all, a little pride, forgetting the people who helped. The Stoics were not against success. They had advice on how to hold it: firmly enough to enjoy it, loosely enough not to be destroyed if it goes.",
+    "recognize": [
+      "Things are good, and you’re waiting for it to fall apart.",
+      "You feel a bit guilty for being happy.",
+      "You notice you’ve started to look down on people.",
+      "You’re so busy with the new life you forgot who helped you get here."
+    ],
+    "quotes": [
+      {
+        "id": "marcus-meditations-8-33",
+        "text": "Receive wealth or prosperity without arrogance; and be ready to let it go.",
+        "original": "Receive [wealth or prosperity] without arrogance; and be ready to let it go.",
+        "adapted": true,
+        "adaptation_note": "The square brackets around “wealth or prosperity”, which mark words Long added for clarity, are removed.",
+        "author": "Marcus Aurelius",
+        "work": "Meditations",
+        "reference": "8.33",
+        "translator": "George Long",
+        "source_url": "https://www.gutenberg.org/ebooks/15877",
+        "who_he_was": "Marcus received more prosperity than almost anyone: adopted into the imperial family, emperor at forty. In Book 1 he praises his adoptive father Antoninus Pius for using comfort “without arrogance and without excusing himself; so that when he had them, he enjoyed them without affectation, and when he had them not, he did not want them.”",
+        "why": "This short line is one of many in Book 8, where Marcus keeps reminding himself how to hold power and comfort. In the Greek it is even shorter: two verbs, receive and release. The words in square brackets were added by Long to make the meaning clear in English.",
+        "meaning": "“Arrogance” means pride that looks down on others. Marcus gives two instructions that seem opposite but belong together. Accept good things fully, without guilt, without false modesty. And hold them knowing they can go. That way you can enjoy them without being owned by them.",
+        "today": "Enjoy what you have built. Really enjoy it. And once in a while, imagine calmly: if this went away, would I still be okay? Would I still be me? If the answer is yes, you can enjoy it without fear. If the answer is no, that’s the part of your life to strengthen while things are good."
+      },
+      {
+        "id": "epictetus-enchiridion-15",
+        "text": "Remember that in life you ought to behave as at a banquet. Suppose that something is carried round and is opposite to you. Stretch out your hand and take a portion with decency. Suppose that it passes by you. Do not detain it.",
+        "original": "Remember that in life you ought to behave as at a banquet. Suppose that something is carried round and is opposite to you. Stretch out your hand and take a portion with decency. Suppose that it passes by you. Do not detain it.",
+        "adapted": false,
+        "author": "Epictetus",
+        "work": "Enchiridion",
+        "reference": "15",
+        "translator": "George Long",
+        "source_url": "https://www.gutenberg.org/ebooks/10661",
+        "who_he_was": "Epictetus lived through both extremes: slavery and, later, fame. Wealthy and powerful Romans travelled to Nicopolis to hear him. He used the image of a Roman dinner party, where dishes were carried round to the guests, because his students knew it well.",
+        "why": "The section continues: “Suppose that it is not yet come to you. Do not send your desire forward to it, but wait till it is opposite to you. Do so with respect to children, so with respect to a wife, so with respect to magisterial offices, so with respect to wealth.” Life, like a banquet, offers good things in turn.",
+        "meaning": "“With decency” means politely, without grabbing. “Detain” means hold back, keep. When something good comes to you, take your share and enjoy it. When it moves on, don’t cling. When it hasn’t arrived yet, don’t stare at it. A good guest enjoys the meal without fighting over the plates.",
+        "today": "This is your turn at the table: enjoy it with gratitude, not anxiety. Take your portion with decency, which means: don’t grab more than you need, don’t hoard, and remember that others are waiting for theirs. One way to do that today: share something good you have with someone who hasn’t had their turn yet."
+      },
+      {
+        "id": "seneca-letters-18-6",
+        "text": "It is precisely in times of immunity from care that the soul should toughen itself beforehand for occasions of greater stress, and it is while Fortune is kind that it should fortify itself against her violence.",
+        "original": "It is precisely in times of immunity from care that the soul should toughen itself beforehand for occasions of greater stress, and it is while Fortune is kind that it should fortify itself against her violence.",
+        "adapted": false,
+        "author": "Seneca",
+        "work": "Moral Letters to Lucilius",
+        "reference": "18.6",
+        "translator": "Richard M. Gummere",
+        "source_url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_18",
+        "who_he_was": "Seneca was one of the richest men in Rome, and he knew from his own life how suddenly Fortune can turn. He had gone from success to exile once already. At the end, everything he had was taken by the emperor he had served.",
+        "why": "Letter 18 is written during the Saturnalia, Rome’s December festival, when the whole city was feasting. Seneca suggests a practice: set aside a few days to live very simply, with plain food and rough clothing, and ask yourself: “Is this the condition that I feared?” Then comes our line, and the image of soldiers training in peacetime.",
+        "meaning": "“Immunity from care” means a time without worries. “Fortune” is luck, which Romans imagined as a goddess who gives and takes. Seneca says: the time to prepare for hard times is now, while things are good, just as soldiers do manoeuvres when there’s no enemy in sight. Not out of fear, but so that fear has less power later.",
+        "today": "While things are good, build something that will hold you if they turn: some savings, a skill, a habit, a few real friendships. And once in a while, try Seneca’s exercise: a day of living simply. You’ll discover you need much less than you think, and the fear of losing it all gets smaller."
+      },
+      {
+        "id": "marcus-meditations-7-27",
+        "text": "Think not so much of what you have not as of what you have: but of the things which you have select the best, and then reflect how eagerly they would have been sought, if you had them not.",
+        "original": "Think not so much of what thou hast not as of what thou hast: but of the things which thou hast select the best, and then reflect how eagerly they would have been sought, if thou hadst them not.",
+        "adapted": true,
+        "adaptation_note": "“thou hast / thou hadst” changed to “you have / you had”.",
+        "author": "Marcus Aurelius",
+        "work": "Meditations",
+        "reference": "7.27",
+        "translator": "George Long",
+        "source_url": "https://www.gutenberg.org/ebooks/15877",
+        "who_he_was": "Book 1 of the Meditations is one long thank-you: to family, teachers, friends and the gods, for what each of them gave him. Gratitude was not an occasional feeling for Marcus. It was a practice he wrote down.",
+        "why": "The passage continues with a warning: “At the same time, however, take care that thou dost not through being so pleased with them accustom thyself to overvalue them, so as to be disturbed if ever thou shouldst not have them.” Gratitude and freedom, in the same breath.",
+        "meaning": "“Reflect how eagerly they would have been sought” means imagine how badly you would want these things if you didn’t have them. Marcus gives a simple exercise: look at the best things in your life and imagine them gone. You will feel their value again. But don’t cling: value them without becoming their prisoner.",
+        "today": "Pick three good things in your life right now: a person, your health, something you built. For each, imagine for a moment that you didn’t have it. Then thank someone connected to one of them, today. Gratitude keeps success from turning into pride, and keeps fear from stealing the joy."
+      }
+    ],
+    "actions": [
+      "Thank one person today who helped you get here, specifically and by name.",
+      "Write down three good things in your life, and imagine for a moment you didn’t have them.",
+      "Put something aside this week (money, time or energy) for a harder season."
+    ],
+    "question": "If all of this were taken away tomorrow, what would remain that is truly yours?",
+    "closing": "Hold it with an open hand. Enjoy it, and stay who you are."
+  }
+]

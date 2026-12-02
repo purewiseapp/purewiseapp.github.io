@@ -1,0 +1,423 @@
+[
+  {
+    "id": "envy",
+    "number": 6,
+    "title": "Envy",
+    "card_subtitle": "When you envy others, or they envy you.",
+    "free": false,
+    "intro": "Envy is quiet. Nobody admits it, and it poisons everything it touches: their success feels like your failure. The Stoics treated it like a mistake in accounting, and showed where the numbers go wrong.",
+    "recognize": [
+      "Someone’s good news made you feel worse, and you hated that it did.",
+      "You scroll, compare, and close the app feeling behind.",
+      "You smile when they win, but something in you tightens.",
+      "Someone is cold to you since things started going well, and you don’t know why."
+    ],
+    "quotes": [
+      {
+        "id": "epictetus-enchiridion-25",
+        "text": "Do not suppose that you receive less than he who has got the lettuces; for as he has the lettuces, so you have the obolus which you did not give.",
+        "original": "do not suppose that you receive less than he who has got the lettuces; for as he has the lettuces, so you have the obolus which you did not give.",
+        "adapted": false,
+        "author": "Epictetus",
+        "work": "Enchiridion",
+        "reference": "25",
+        "translator": "George Long",
+        "source_url": "https://www.gutenberg.org/ebooks/10661",
+        "who_he_was": "Epictetus taught in Nicopolis to young men who would go on to compete for offices, honours and invitations from the powerful. He had watched that competition from below, as a slave in a powerful household in Rome, where favour was everything.",
+        "why": "Section 25 begins: “Has any man been preferred before you at a banquet, or in being saluted, or in being invited to a consultation?” Then he asks what those things cost. They are “sold” for a price: flattery, attendance, compliments. If you didn’t pay the price, you can’t complain you didn’t get the goods. Then comes the lettuce example.",
+        "meaning": "An “obolus” was a small Greek coin, like a penny. Lettuces cost an obolus. If someone paid and got lettuces, and you didn’t pay and didn’t get them, you haven’t lost anything: you still have your coin. Envy forgets the price. It sees what they got, never what they gave for it: hours, flattery, compromises you may not want to make.",
+        "today": "Pick the person you envy most right now. Write down what they have. Then write what it really cost them: time, risk, sleep, relationships, things they had to say or do. Ask yourself honestly: would I pay that price? If not, you have your obolus. If yes, then stop envying and start paying."
+      },
+      {
+        "id": "seneca-on-anger-3-31",
+        "text": "No man is satisfied with his own lot if he fixes his attention on that of another.",
+        "original": "No man is satisfied with his own lot if he fixes his attention on that of another:",
+        "adapted": true,
+        "adaptation_note": "The colon at the end is replaced by a full stop; the sentence continues in the original.",
+        "author": "Seneca",
+        "work": "On Anger",
+        "reference": "3.31",
+        "translator": "Aubrey Stewart",
+        "source_url": "https://www.gutenberg.org/ebooks/64576",
+        "who_he_was": "Seneca wrote On Anger, a work in three books addressed to his older brother Novatus, around the time of the emperor Claudius. He was rich, famous and close to power, which gave him a clear view of how envy works among people who already have a great deal.",
+        "why": "In this part of the third book Seneca lists the hidden sources of anger. One of them is comparison. He continues: “this leads to our being angry even with the gods, because somebody precedes us, though we forget of how many we take precedence.” Then he quotes the endless complaints of Roman officials: given the praetorship, but wanted the consulship; given the consulship, but not the priesthood.",
+        "meaning": "“Lot” means your share in life. “Fixes his attention” means keeps staring at. Seneca’s observation is almost a law: as long as your eyes are on someone else’s plate, yours will look small, whatever is on it. Even very successful Romans felt cheated, because there was always someone one step higher.",
+        "today": "Envy is not a sign that your life is bad. It is a sign of where your eyes are. Today, when you catch yourself comparing, move your attention back to your own plate on purpose: name three things in your life right now that someone else would want. Seneca’s point is that there are always people looking at you the way you look at others."
+      },
+      {
+        "id": "seneca-letters-15-10",
+        "text": "When you see many ahead of you, think how many are behind!",
+        "original": "When you see many ahead of you, think how many are behind!",
+        "adapted": false,
+        "author": "Seneca",
+        "work": "Moral Letters to Lucilius",
+        "reference": "15.10",
+        "translator": "Richard M. Gummere",
+        "source_url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_15",
+        "who_he_was": "Seneca wrote these letters to Lucilius, a man of modest origins who had risen to be a Roman official in Sicily. Seneca himself had climbed very high and seen how the climb never seems to end for those who are on it.",
+        "why": "Letter 15 is about not exhausting yourself chasing what others have. Seneca writes: “Therefore continually remind yourself, Lucilius, how many ambitions you have attained.” After our line he adds: “But what have you to do with the others? You have outstripped yourself.”",
+        "meaning": "Simple and practical. When you only look up, you only see people ahead. Look around and you also see people who would be happy to be where you are. And then Seneca goes further: the only fair comparison is with who you were before. “Outstripped” means passed, overtaken.",
+        "today": "Write down three things you have today that you wanted a few years ago. Then write one way you are better than you were last year. That’s the comparison that counts. If you must compare, compare with your past self. It’s the only race where you know the full story of both runners."
+      },
+      {
+        "id": "marcus-meditations-10-36",
+        "text": "There is no man so fortunate that there shall not be by him when he is dying some who are pleased with what is going to happen.",
+        "original": "There is no man so fortunate that there shall not be by him when he is dying some who are pleased with what is going to happen.",
+        "adapted": false,
+        "author": "Marcus Aurelius",
+        "work": "Meditations",
+        "reference": "10.36",
+        "translator": "George Long",
+        "source_url": "https://www.gutenberg.org/ebooks/15877",
+        "who_he_was": "Marcus was the most powerful man in the world, and he knew how many people around him wanted his position, or simply resented him for having it. He also wrote openly in the Meditations about his own mortality, again and again, as a way to see things clearly.",
+        "why": "Marcus imagines his own deathbed. Even a good and wise man, he writes, will have someone thinking: “Let us at last breathe freely, being relieved from this schoolmaster.” And he, Marcus, has given people far more reasons. His conclusion is not bitterness: he says to leave life without being less kind to those people, because of it.",
+        "meaning": "“Fortunate” means lucky, successful. Marcus is saying: some people will be glad when you are gone, however good you are. Envy and resentment toward anyone who stands out are permanent features of human life. Seen this way, being envied stops being a puzzle you need to solve. It simply comes with doing something.",
+        "today": "If someone resents you for doing well, don’t shrink to make them comfortable, and don’t make it about them. Some people will be cold to you whatever you do. Marcus’s answer is to stay kind and keep going. Being envied is the price of moving. It isn’t a sign you did something wrong."
+      }
+    ],
+    "actions": [
+      "Write down the person you envy most, and what their success really cost them. Decide if you’d pay that price.",
+      "Send a genuine congratulations to someone today, especially if it’s a little hard to do.",
+      "List three things you have now that you once wanted. Read the list tonight."
+    ],
+    "question": "If you could swap your whole life with the person you envy (not just the good parts), would you really do it?",
+    "closing": "Look at your own plate. It is the only one you can eat from."
+  },
+  {
+    "id": "anger",
+    "number": 7,
+    "title": "Anger at someone",
+    "card_subtitle": "When you can’t let it go and part of you wants revenge.",
+    "free": false,
+    "intro": "Anger feels like strength. It promises that if you hit back, you will feel better. The Stoics wrote more about anger than about almost anything else, and their verdict was clear: it costs more than whatever caused it.",
+    "recognize": [
+      "You keep rehearsing what you’ll say to them.",
+      "You’ve written the message and deleted it three times.",
+      "Part of you wants them to suffer the way you did.",
+      "It happened days ago, and it still ruins your mornings."
+    ],
+    "quotes": [
+      {
+        "id": "marcus-meditations-6-6",
+        "text": "The best way of avenging yourself is not to become like the wrong-doer.",
+        "original": "The best way of avenging thyself is not to become like [the wrong-doer].",
+        "adapted": true,
+        "adaptation_note": "“thyself” changed to “yourself”; the square brackets, which mark words Long added for clarity, are removed.",
+        "author": "Marcus Aurelius",
+        "work": "Meditations",
+        "reference": "6.6",
+        "translator": "George Long",
+        "source_url": "https://www.gutenberg.org/ebooks/15877",
+        "who_he_was": "Marcus had every means of revenge an emperor could have. When his general Avidius Cassius rebelled in AD 175 and was killed by his own officers, the historian Cassius Dio reports that Marcus did not want to see the head, and treated the rebel’s family with unusual mildness.",
+        "why": "This line stands alone in Book 6, among other short notes Marcus wrote to himself. In his introduction, the translator George Long explains it: Marcus is not recommending a clever form of revenge. He is telling those who talk of revenge: do not become like the one who wronged you.",
+        "meaning": "“Avenging” means taking revenge. “The wrong-doer” is the person who wronged you. The usual idea of revenge is to do to them what they did to you. Marcus turns it inside out: if you do that, they have won twice, because now there are two people like them. The real victory is to stay who you are.",
+        "today": "When you imagine revenge, ask what it would make you: someone who lies, humiliates, cheats, or posts things to hurt? If so, the revenge would hand them the last word, because it would change you into them. Let the best answer be your life going on unchanged, and clearly better than theirs."
+      },
+      {
+        "id": "seneca-on-anger-2-29",
+        "text": "The greatest remedy for anger is delay: beg anger to grant you this at the first, not in order that it may pardon the offence, but that it may form a right judgment about it: if it delays, it will come to an end.",
+        "original": "The greatest remedy for anger is delay: beg anger to grant you this at the first, not in order that it may pardon the offence, but that it may form a right judgment about it: if it delays, it will come to an end.",
+        "adapted": false,
+        "author": "Seneca",
+        "work": "On Anger",
+        "reference": "2.29",
+        "translator": "Aubrey Stewart",
+        "source_url": "https://www.gutenberg.org/ebooks/64576",
+        "who_he_was": "Seneca wrote On Anger for his brother Novatus, in a Rome where angry emperors could ruin a life with one word. He had seen Caligula’s rages up close; Caligula is said to have been so jealous of Seneca’s talent as a speaker that he considered having him killed.",
+        "why": "In Book 2, Seneca moves from describing anger to curing it. He has just advised putting yourself in the other person’s place and asking “have we ever fallen into this kind of error?” Then comes his most practical advice: delay. He adds: “do not attempt to quell it all at once, for its first impulses are fierce.”",
+        "meaning": "A “remedy” is a cure. “Beg anger to grant you this” means ask your anger for a small favour: time. Not to forgive, just to judge properly. Seneca knew that anger is strongest at the start and fades if it isn’t fed. Most of the damage we do in anger happens in the first minutes.",
+        "today": "Make a rule for yourself today: no reply, no message, no decision while angry. Write it if you need to, but don’t send it. Give it one night. Tomorrow, read it again and decide. Seneca doesn’t ask you to stop being angry. He asks you to stop acting while you are."
+      },
+      {
+        "id": "marcus-meditations-11-18-8",
+        "text": "Consider how much more pain is brought on us by the anger and vexation caused by such acts than by the acts themselves, at which we are angry and vexed.",
+        "original": "consider how much more pain is brought on us by the anger and vexation caused by such acts than by the acts themselves, at which we are angry and vexed",
+        "adapted": false,
+        "author": "Marcus Aurelius",
+        "work": "Meditations",
+        "reference": "11.18",
+        "translator": "George Long",
+        "source_url": "https://www.gutenberg.org/ebooks/15877",
+        "who_he_was": "Marcus was known in his lifetime for a calm temper, but his notebook shows it was not natural; it was trained. Book 1 begins by thanking his grandfather for teaching him “the government of my temper.”",
+        "why": "Meditations 11.18 is a list of nine things to remember when someone offends you. Earlier points include: they act out of ignorance, you have faults too, and you can’t be sure they really did wrong. This is the eighth. The ninth follows: “a good disposition is invincible if it be genuine.”",
+        "meaning": "“Vexation” means irritation. Marcus does the maths: what they did hurt once. Your anger about it hurts every time you think of it, sometimes for years. In most cases, the anger costs far more than the original offence. That’s why he treats letting go not as a gift to them, but as protection for yourself.",
+        "today": "Estimate honestly: how many hours has this anger taken from you so far? Sleep, focus, mood, conversations? Compare that with how long the actual event lasted. That gap is what you can win back. Every time you notice yourself replaying it, say: “This is the second, bigger injury. And I’m the one doing it.”"
+      },
+      {
+        "id": "epictetus-discourses-1-18",
+        "text": "Why then are we angry? Is it because we value so much the things of which these men rob us?",
+        "original": "why then are we angry? is it because we value so much the things of which these men rob us?",
+        "adapted": false,
+        "author": "Epictetus",
+        "work": "Discourses",
+        "reference": "1.18",
+        "translator": "George Long",
+        "source_url": "https://en.wikisource.org/wiki/The_Discourses_of_Epictetus;_with_the_Encheiridion_and_Fragments/Book_1/Chapter_18",
+        "who_he_was": "Epictetus lived very simply. In this same talk he tells his students that a thief once stole the iron lamp from beside his household gods, and he decided that next time he would buy an earthen one, because “a man only loses that which he has.”",
+        "why": "The chapter is titled “That we ought not to be angry with the errors (faults) of others.” Epictetus argues that people who do wrong are mistaken about what is good, and that we should “pity him rather.” Then he asks why we get so angry, and continues: “Do not admire your clothes, and then you will not be angry with the thief.”",
+        "meaning": "“These men” are the people who wronged you. Epictetus suggests that the size of your anger shows the size of your attachment. If something didn’t matter to you, losing it wouldn’t enrage you. That doesn’t make what they did right. It shows you which of your values the anger is protecting, so you can look at that value honestly.",
+        "today": "Ask yourself: what exactly did they take from me? Money, pride, time, a version of the future? Then ask: how much is that really worth to me, compared to my peace? Sometimes it is worth fighting for, calmly and fairly. Often, you’ll find the anger is guarding something smaller than it feels."
+      }
+    ],
+    "actions": [
+      "Write the angry message you want to send. Don’t send it. Read it again tomorrow.",
+      "Each time you replay the scene today, stop and name one thing in front of you right now.",
+      "Before you sleep, write one sentence: what would I do here if I didn’t want to become like them?"
+    ],
+    "question": "A year from now, what will you be proudest of: what you did to them, or what you refused to become?",
+    "closing": "Revenge makes two of them. Stay one of you."
+  },
+  {
+    "id": "rejection-and-heartbreak",
+    "number": 8,
+    "title": "Rejection & heartbreak",
+    "card_subtitle": "When they don’t choose you, or they leave.",
+    "free": false,
+    "intro": "Being rejected by someone you love can feel like a verdict on your whole worth. The Stoics drew a clear line between what is in your power and what is not, and another person’s heart is on the far side of that line.",
+    "recognize": [
+      "You check their profile even though you told yourself you wouldn’t.",
+      "You keep asking what you did wrong, and what you should have said.",
+      "They moved on fast, and you feel replaced.",
+      "You thought a new place or new people would fix it, and the feeling came with you."
+    ],
+    "quotes": [
+      {
+        "id": "epictetus-enchiridion-1",
+        "text": "Of things some are in our power, and others are not.",
+        "original": "Of things some are in our power, and others are not.",
+        "adapted": false,
+        "author": "Epictetus",
+        "work": "Enchiridion",
+        "reference": "1",
+        "translator": "George Long",
+        "source_url": "https://www.gutenberg.org/ebooks/10661",
+        "who_he_was": "Epictetus was born a slave: his body, his time and even his name belonged to someone else. That may be why he thought so carefully about what nobody can take away. His answer became the foundation of everything he taught.",
+        "why": "These are the very first words of the Enchiridion, the handbook that gives this Handbook its name. Epictetus continues: in our power are our opinions, desires and aversions, “in a word, whatever are our acts”; not in our power are “the body, property, reputation, offices (magisterial power), and in a word, whatever are not our own acts.” Everything else in the handbook builds on this.",
+        "meaning": "“In our power” means up to us, under our control. Your actions, your choices, how you respond: yours. Other people’s feelings, choices and decisions: not yours. Including whether someone loves you. You can be kind, honest and present; whether they choose you is decided on their side of the line.",
+        "today": "Divide a page in two. Left: what was in my power in this relationship. Right: what was not. Put “whether they loved me” on the right. Look at the left side honestly: what you did well and what you’d change. That side is for learning. The right side is for letting go. Stop asking the right side for answers."
+      },
+      {
+        "id": "marcus-meditations-8-47",
+        "text": "If you are pained by any external thing, it is not this thing that disturbs you, but your own judgment about it. And it is in your power to wipe out this judgment now.",
+        "original": "If thou art pained by any external thing, it is not this thing that disturbs thee, but thy own judgment about it. And it is in thy power to wipe out this judgment now.",
+        "adapted": true,
+        "adaptation_note": "“thou art” changed to “you are”, “thee” to “you”, “thy” to “your”.",
+        "author": "Marcus Aurelius",
+        "work": "Meditations",
+        "reference": "8.47",
+        "translator": "George Long",
+        "source_url": "https://www.gutenberg.org/ebooks/15877",
+        "who_he_was": "Marcus lost many people he loved. Several of his children died young. His wife Faustina died in AD 175 while travelling with him in the East. His notebook does not pretend that this was easy; it is the record of a man working through it.",
+        "why": "This passage is part of a long reflection in Book 8 on how much of our suffering comes from our own judgments. Marcus continues: “But if anything in thy own disposition gives thee pain, who hinders thee from correcting thy opinion?” He is speaking to himself, as always, in the second person.",
+        "meaning": "“External thing” means something outside you: an event, a person’s decision. “Judgment” means the story you tell about it. The breakup happened. “I’m unlovable, I’ll never find anyone, I wasted years” is the judgment. Marcus says the judgment is what hurts most, and it can be changed. Not the event: the story.",
+        "today": "Write the exact sentences in your head about this rejection. Then question each one: is “I’ll never find anyone” a fact or a prediction? Is “I wasted years” true, or did you also learn and grow? You can’t erase the sadness in a day, and you don’t need to. But you can stop adding false verdicts on top of it."
+      },
+      {
+        "id": "seneca-letters-28-1",
+        "text": "You need a change of soul rather than a change of climate.",
+        "original": "You need a change of soul rather than a change of climate.",
+        "adapted": false,
+        "author": "Seneca",
+        "work": "Moral Letters to Lucilius",
+        "reference": "28.1",
+        "translator": "Richard M. Gummere",
+        "source_url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_28",
+        "who_he_was": "Seneca himself had been forced to change place: eight years of exile on the island of Corsica under the emperor Claudius. He knew from experience that moving somewhere new does not, by itself, move what is inside you.",
+        "why": "Lucilius has been travelling, hoping it would cure his low mood, and it hasn’t worked. Seneca asks: “Are you surprised, as if it were a novelty, that after such long travel and so many changes of scene you have not been able to shake off the gloom and heaviness of your mind?” Then he quotes Socrates: you always take yourself with you.",
+        "meaning": "“Climate” means place, surroundings. After heartbreak, many people try to fix it from the outside: a new city, a new look, new people, a rebound. Seneca isn’t against change. He’s saying the heavy thing travels with you. What needs to change is inside: how you see yourself, what you expect, what you’re carrying.",
+        "today": "Before the next big outside change (moving, a rebound, a total makeover), ask what you hope it will fix inside. Then work on that directly: talk to someone, write it out, rebuild one habit that’s yours alone. Outside changes can help, once the inside one has started."
+      },
+      {
+        "id": "epictetus-enchiridion-8",
+        "text": "Seek not that the things which happen should happen as you wish; but wish the things which happen to be as they are, and you will have a tranquil flow of life.",
+        "original": "Seek not that the things which happen should happen as you wish; but wish the things which happen to be as they are, and you will have a tranquil flow of life.",
+        "adapted": false,
+        "author": "Epictetus",
+        "work": "Enchiridion",
+        "reference": "8",
+        "translator": "George Long",
+        "source_url": "https://www.gutenberg.org/ebooks/10661",
+        "who_he_was": "Epictetus was, according to ancient sources, lame for much of his life. He spoke about pain and loss not as a theory but as someone who had to live with them every day, and still chose a calm, purposeful life.",
+        "why": "This short section sits among the first lessons of the handbook, right after examples about being prepared to lose what you love. Epictetus is teaching the second great Stoic move: after separating what is in your power, stop fighting reality in the part that isn’t.",
+        "meaning": "“Seek not” means don’t demand. “Tranquil” means calm. It doesn’t mean pretending you’re glad they left. It means stopping the inner war against the fact. Every day spent demanding that the past go differently is a day of extra pain. Accepting what is opens the door to what’s next.",
+        "today": "Notice the thoughts that start with “if only” and “they should have.” Each one is a small fight with something that already happened. Replace one today with: “It happened. Now what?” Acceptance is not giving up. It is putting your strength where it can still change something."
+      }
+    ],
+    "actions": [
+      "Mute or archive their profile today. Not out of anger: just to stop reopening the wound.",
+      "Write a list of what was in your power in the relationship and what was not. Keep only the first list for reflection.",
+      "Do one thing today that belongs only to you: a walk, a skill, a meal with a friend."
+    ],
+    "question": "What would you still value about yourself if nobody chose you this year?",
+    "closing": "Their choice was theirs to make. Your worth was never on the table."
+  },
+  {
+    "id": "losing-someone",
+    "number": 9,
+    "title": "Losing someone",
+    "card_subtitle": "When someone dies or leaves your life for good.",
+    "free": false,
+    "intro": "Grief is not a problem to solve. The Stoics are sometimes imagined as cold, but on loss they were tender: Seneca wrote that tears are natural, and Marcus filled the first book of his notebook with gratitude for the people who had shaped him. If your grief is very heavy right now, please also talk to someone you trust.",
+    "recognize": [
+      "You reach for your phone to tell them something, and remember.",
+      "People expect you to be fine already.",
+      "You feel guilty when you laugh.",
+      "You keep thinking about what you should have said."
+    ],
+    "quotes": [
+      {
+        "id": "seneca-letters-63-1",
+        "text": "Let not the eyes be dry when we have lost a friend, nor let them overflow. We may weep, but we must not wail.",
+        "original": "Let not the eyes be dry when we have lost a friend, nor let them overflow. We may weep, but we must not wail.",
+        "adapted": false,
+        "author": "Seneca",
+        "work": "Moral Letters to Lucilius",
+        "reference": "63.1",
+        "translator": "Richard M. Gummere",
+        "source_url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_63",
+        "who_he_was": "Seneca lived through the deaths of many people close to him. In this letter he even admits a personal failing: when his dear friend Annaeus Serenus died, he wept so much that he became, in his words, an example of one who is overcome by grief.",
+        "why": "Lucilius has lost his friend Flaccus. Seneca begins: “I am grieved to hear that your friend Flaccus is dead, but I would not have you sorrow more than is fitting.” He doesn’t ask Lucilius not to mourn at all. He sets a middle path: real grief, without being destroyed by it.",
+        "meaning": "“Overflow” means flood without end. To “wail” is to cry out without restraint, as if despair were a duty. Seneca makes room for tears: dry eyes would be unnatural. What he warns against is turning grief into a permanent identity, or into a show of how much you suffer.",
+        "today": "Let yourself cry. It is not weakness, and the Stoics didn’t think so either. And if days pass where you feel a little lighter, let that happen too, without guilt. Feeling better is not forgetting them. Both the tears and the lighter days are part of loving someone who is gone."
+      },
+      {
+        "id": "seneca-letters-63-4",
+        "text": "Let us see to it that the recollection of those whom we have lost becomes a pleasant memory to us.",
+        "original": "Let us see to it that the recollection of those whom we have lost becomes a pleasant memory to us.",
+        "adapted": false,
+        "author": "Seneca",
+        "work": "Moral Letters to Lucilius",
+        "reference": "63.4",
+        "translator": "Richard M. Gummere",
+        "source_url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_63",
+        "who_he_was": "Seneca wrote this in the last years of his life, already in his sixties, knowing that his own time could end at any moment under Nero. The letters have the tone of an older man who has buried many people and has thought about how to carry them.",
+        "why": "In the same letter, after the advice on tears, Seneca talks about memory. He goes on: “No man reverts with pleasure to any subject which he will not be able to reflect upon without pain.” Then he quotes his teacher Attalus: “The remembrance of lost friends is pleasant in the same way that certain fruits have an agreeably acid taste.”",
+        "meaning": "“Recollection” means remembering. Seneca suggests a slow, deliberate task: turning memory from a wound into a gift. At first, every memory stings. Over time, if we let it, the same memories can bring warmth, like a taste that is sharp and sweet at the same time.",
+        "today": "Write down one specific, happy memory of the person you lost: a sentence they always said, a place, a joke. Small and concrete. Read it when grief is heavy. Share it with someone who also knew them. Memories that are spoken and shared slowly change from pain into something you’re glad to carry."
+      },
+      {
+        "id": "marcus-meditations-1-1",
+        "text": "From my grandfather Verus I learned good morals and the government of my temper.",
+        "original": "From my grandfather Verus [I learned] good morals and the government of my temper.",
+        "adapted": true,
+        "adaptation_note": "The square brackets around “I learned”, which mark words Long added for clarity, are removed.",
+        "author": "Marcus Aurelius",
+        "work": "Meditations",
+        "reference": "1.1",
+        "translator": "George Long",
+        "source_url": "https://www.gutenberg.org/ebooks/15877",
+        "who_he_was": "Marcus lost his father when he was very young and was raised largely by his grandfather, Marcus Annius Verus. Many of the people named in Book 1 of the Meditations were already dead when he wrote it, probably during the wars on the Danube in the 170s.",
+        "why": "This is the first sentence of the whole Meditations. Book 1 is a list: from each person who shaped him (grandfather, mother, teachers, his adoptive father, friends) Marcus writes down exactly what he received. “From my mother, piety and beneficence…” It ends: “Among the Quadi at the Granua,” a camp on the frontier.",
+        "meaning": "“Good morals” means good character. “The government of my temper” means controlling his anger. Marcus does not write about how much he misses these people. He writes about what they left in him. It is a way of keeping them alive: by naming the parts of yourself that came from them.",
+        "today": "Write your own version: “From ___, I learned ___.” One line for the person you lost, as specific as possible. Then look for one way to practise that thing this week. The people we lose don’t only leave a gap. They leave something in us that continues, every time we use it."
+      },
+      {
+        "id": "epictetus-enchiridion-11",
+        "text": "Never say about anything, I have lost it, but say I have restored it.",
+        "original": "Never say about anything, I have lost it, but say I have restored it.",
+        "adapted": false,
+        "author": "Epictetus",
+        "work": "Enchiridion",
+        "reference": "11",
+        "translator": "George Long",
+        "source_url": "https://www.gutenberg.org/ebooks/10661",
+        "who_he_was": "Epictetus is the hardest of the three Stoics on this subject. He taught that everything we have, including the people we love, is on loan. He had lived without owning even himself, and that shaped how he thought about having and losing.",
+        "why": "The section continues: “Is your child dead? It has been restored. Is your wife dead? She has been restored.” And it ends: “So long as he may allow you, take care of it as a thing which belongs to another, as travellers do with their inn.” It is one of his most demanding teachings.",
+        "meaning": "“Restored” means given back, returned. Epictetus asks us to see the people we love as a gift we were allowed to hold for a while, not as possessions. This is hard to hear in fresh grief, and it is not meant to stop you from mourning. It shifts the question from “why was this taken?” toward “what a gift it was to have them.”",
+        "today": "This idea may be too much in the first days, and that’s fine: come back to it later. When you’re ready, try changing one sentence. Instead of “I lost them,” try “I had them, for this many years.” Count the years, the conversations, the help. Gratitude doesn’t replace grief, but it can stand next to it."
+      }
+    ],
+    "actions": [
+      "Write one specific happy memory of them, and share it with someone who knew them.",
+      "Write a line in the style of Marcus: “From ___, I learned ___.”",
+      "Let someone help you today with one small thing. You don’t have to carry this alone."
+    ],
+    "question": "What did this person leave in you, and how can you keep it alive in the way you live?",
+    "closing": "We lose their presence. We keep what they made of us."
+  },
+  {
+    "id": "fear-of-the-future",
+    "number": 10,
+    "title": "Fear of the future",
+    "card_subtitle": "When your mind keeps rehearsing the worst.",
+    "free": false,
+    "intro": "Anxiety is the habit of living a disaster before it happens, often many times over. The Stoics knew this pattern well. They didn’t tell people to stop caring about the future. They taught them to stop suffering it in advance.",
+    "recognize": [
+      "You’re awake at 3 a.m. playing out the worst-case scenario.",
+      "You can’t enjoy today because of what might happen next month.",
+      "You check, re-check and plan, and still don’t feel safe.",
+      "The thing you feared happened, and it was smaller than the fear."
+    ],
+    "quotes": [
+      {
+        "id": "seneca-letters-13-4",
+        "text": "There are more things, Lucilius, likely to frighten us than there are to crush us; we suffer more often in imagination than in reality.",
+        "original": "There are more things, Lucilius, likely to frighten us than there are to crush us; we suffer more often in imagination than in reality.",
+        "adapted": false,
+        "author": "Seneca",
+        "work": "Moral Letters to Lucilius",
+        "reference": "13.4",
+        "translator": "Richard M. Gummere",
+        "source_url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_13",
+        "who_he_was": "Seneca had real reasons to be afraid: he had been sentenced to exile, he served an unpredictable emperor, and he had seen friends executed. He wrote about fear as someone who lived with genuine danger, not imagined danger alone.",
+        "why": "Letter 13 is titled “On groundless fears.” Seneca tells Lucilius he wants to give him “some additional safeguards.” He then admits he is speaking gently, not in the strict Stoic style, and gives his advice: “What I advise you to do is, not to be unhappy before the crisis comes.”",
+        "meaning": "“Crush” means destroy. Seneca makes a simple count: the things that scare us are far more numerous than the things that actually harm us. Most fears never arrive, or arrive smaller. Yet we pay for each of them in full, in our imagination, sometimes over and over.",
+        "today": "Write down your three biggest fears right now. Next to each, write: has this actually happened yet? Then look back at what you feared a year ago. How many came true, and how bad were they? Keep this list. It is evidence against the next 3 a.m. thought."
+      },
+      {
+        "id": "marcus-meditations-7-8",
+        "text": "Let not future things disturb you, for you will come to them, if it shall be necessary, having with you the same reason which now you use for present things.",
+        "original": "Let not future things disturb thee, for thou wilt come to them, if it shall be necessary, having with thee the same reason which now thou usest for present things.",
+        "adapted": true,
+        "adaptation_note": "“thee” changed to “you”, “thou wilt” to “you will”, “thou usest” to “you use”.",
+        "author": "Marcus Aurelius",
+        "work": "Meditations",
+        "reference": "7.8",
+        "translator": "George Long",
+        "source_url": "https://www.gutenberg.org/ebooks/15877",
+        "who_he_was": "Marcus ruled during one of the most uncertain periods in Roman history: years of war on the northern frontier, and a plague, the Antonine plague, that killed huge numbers of people across the empire. Every day brought news he could not control.",
+        "why": "This line stands alone between other short notes in Book 7. Just before, Marcus reminds himself not to be ashamed to ask for help, like a soldier who cannot climb the wall alone. The two notes go together: you will face what comes, and you won’t have to face it with nothing.",
+        "meaning": "“Reason” here means your mind, your judgment, your ability to think things through. Marcus’s argument is quiet but strong: whatever comes, you will meet it with the same mind you’re using right now to deal with today. You don’t need to solve tomorrow tonight. You will be there, and you will be equipped.",
+        "today": "Think of a hard thing you already got through: an exam, a loss, a fight, a bad year. You didn’t know how you would handle it, and you did. Remind yourself of that tonight. The future version of you will have everything you have now, plus more experience."
+      },
+      {
+        "id": "marcus-meditations-8-36",
+        "text": "Do not disturb yourself by thinking of the whole of your life. Let not your thoughts at once embrace all the various troubles which you may expect to befall you.",
+        "original": "Do not disturb thyself by thinking of the whole of thy life. Let not thy thoughts at once embrace all the various troubles which thou mayest expect to befall thee:",
+        "adapted": true,
+        "adaptation_note": "“thyself / thy / thou mayest / thee” changed to “yourself / your / you may / you”; the final colon becomes a full stop.",
+        "author": "Marcus Aurelius",
+        "work": "Meditations",
+        "reference": "8.36",
+        "translator": "George Long",
+        "source_url": "https://www.gutenberg.org/ebooks/15877",
+        "who_he_was": "Marcus carried responsibility for millions of people and for a war that seemed to have no end. If anyone had reasons to be overwhelmed by the whole picture, it was him. His notebook shows him breaking it down into one day, one task at a time.",
+        "why": "He continues: “but on every occasion ask thyself, What is there in this which is intolerable and past bearing? for thou wilt be ashamed to confess. In the next place remember that neither the future nor the past pains thee, but only the present.” He is teaching himself to shrink the problem to its real size.",
+        "meaning": "“Embrace” here means take in all at once. “Befall” means happen to. Anxiety stacks everything: next week, next year, your whole life, all at once. Marcus says: separate them. Look at what is in front of you now and ask honestly whether this, right now, is unbearable. Usually, the honest answer is no.",
+        "today": "When the spiral starts, ask Marcus’s question out loud: “What, in this exact moment, is unbearable?” Not next month: this moment. Then do one thing for the next hour only. Life is lived in pieces this size. You only ever have to carry today’s piece."
+      },
+      {
+        "id": "seneca-shortness-of-life-9",
+        "text": "There is no such obstacle to true living as waiting, which loses to-day while it is depending on the morrow.",
+        "original": "there is no such obstacle to true living as waiting, which loses to-day while it is depending on the morrow.",
+        "adapted": false,
+        "author": "Seneca",
+        "work": "On the Shortness of Life",
+        "reference": "9",
+        "translator": "Aubrey Stewart",
+        "source_url": "https://www.gutenberg.org/ebooks/64576",
+        "who_he_was": "Seneca wrote On the Shortness of Life to Paulinus, an official in charge of Rome’s grain supply, a busy and important man. Seneca himself was a busy man of affairs, and the work is partly a warning to himself.",
+        "why": "In this chapter Seneca criticises people who spend life planning for later. Just before our line he writes that “postponement is the greatest waste of life: it wrings day after day from us, and takes away the present by promising something hereafter.” Right after it: “everything future is uncertain: live now straightway.”",
+        "meaning": "An “obstacle” is something in the way. “The morrow” is tomorrow. Anxiety and endless waiting do the same thing: they put your attention on tomorrow and leave today empty. Seneca calls it a loss: today, the only day you can actually live, is spent waiting for a day that may be different from what you imagine.",
+        "today": "Choose one thing today that you would normally postpone until “things are settled”: calling someone, starting the project, going outside, resting without guilt. Do it today, while the future is still uncertain. It will always be uncertain. Today is the only place where you can actually live."
+      }
+    ],
+    "actions": [
+      "Write your three biggest fears. Next to each, write whether it has actually happened.",
+      "When you start spiralling, ask out loud: “What, right now, is unbearable?”",
+      "Do one thing today you’ve been postponing until the future feels safer."
+    ],
+    "question": "How many of the things you feared last year actually happened, and how much of your life did the fear cost?",
+    "closing": "You will meet tomorrow with the same mind you have today. That is enough."
+  }
+]

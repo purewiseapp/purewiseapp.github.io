@@ -1,0 +1,7 @@
+node_modules/
+private/
+sources/
+references/
+screenshots/
+.claude/
+prompt_claude_code_purewise_handbook.md

@@ -1,0 +1,29 @@
+{
+  "name": "purewise-handbook",
+  "version": "1.0.0",
+  "description": "The pure.wise Handbook",
+  "main": "index.js",
+  "scripts": {
+    "serve": "node tools/serve.mjs",
+    "content": "node tools/build-content.mjs && node tools/verify.mjs && node tools/verification.mjs",
+    "sw": "node tools/build-sw.mjs",
+    "build": "npm run content && npm run site && npm run sw",
+    "icons": "node tools/icons.mjs",
+    "textures": "node tools/paper.mjs",
+    "site": "node tools/build-site.mjs",
+    "site-assets": "node tools/site-assets.mjs",
+    "pdf": "node tools/build-pdf.mjs && node tools/check-pdf.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@fontsource/literata": "^5.3.0",
+    "@fontsource/tinos": "^5.3.0",
+    "mupdf": "^1.28.6",
+    "playwright-core": "^1.65.1",
+    "sharp": "^0.35.6"
+  },
+  "private": true
+}
