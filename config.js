@@ -11,7 +11,7 @@ window.PW_CONFIG = {
   GUMROAD_LINK: "https://purewise.gumroad.com/l/handbook",
 
   // Link del Free Sample gratuito su Gumroad (prodotto a 0). Lascia "" per nascondere il pulsante.
-  FREE_SAMPLE_LINK: "",
+  FREE_SAMPLE_LINK: "https://purewise.gumroad.com/l/free-sample",
 
   // Prezzo mostrato sul sito (solo testo, il prezzo vero lo decidi su Gumroad)
   PRICE: "€12",
