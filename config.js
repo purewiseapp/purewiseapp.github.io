@@ -8,18 +8,18 @@ window.PW_CONFIG = {
   SITE_URL: "https://purewiseapp.github.io/purewise",
 
   // Link del prodotto su Gumroad (lo incolli quando crei il prodotto)
-  GUMROAD_LINK: "GUMROAD_LINK",
+  GUMROAD_LINK: "https://purewise.gumroad.com/l/handbook",
 
   // Link del Free Sample gratuito su Gumroad (prodotto a 0). Lascia "" per nascondere il pulsante.
   FREE_SAMPLE_LINK: "",
 
   // Prezzo mostrato sul sito (solo testo, il prezzo vero lo decidi su Gumroad)
-  PRICE: "PRICE",
+  PRICE: "€12",
 
   // ACCESSO ALL'APP — due possibilità:
   // 1) CODICE PERSONALE (consigliato): ogni cliente riceve da Gumroad un codice suo.
   //    Incolla qui il "product ID" che Gumroad ti mostra (vedi README). Se è pieno, vale questo.
-  GUMROAD_PRODUCT_ID: "",
+  GUMROAD_PRODUCT_ID: "OiQTKzv6nGNTV-LFJlm8oA==",
   //    Su quanti dispositivi può essere usato lo stesso codice personale
   MAX_DEVICES: 3,
   // 2) CODICE UNICO per tutti (usato solo se GUMROAD_PRODUCT_ID è vuoto). Lascia "" per nessun codice.
@@ -32,7 +32,7 @@ window.PW_CONFIG = {
   TIKTOK_LINK: "https://www.tiktok.com/@pure.wise5",
 
   // Email di contatto (pagina Privacy & Terms)
-  CONTACT_EMAIL: "CONTACT_EMAIL",
+  CONTACT_EMAIL: "purewise.handbook@gmail.com",
 
   // GoatCounter (statistiche senza cookie): es. "purewise" se il tuo indirizzo è purewise.goatcounter.com
   GOATCOUNTER_CODE: "",
