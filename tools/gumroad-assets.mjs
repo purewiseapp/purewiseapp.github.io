@@ -33,6 +33,21 @@ const jobs = {
     <span class="tag" style="align-self:flex-start">Free sample</span>
     <div class="t" style="font-size:62px;margin:26px 0 18px">The pure.wise<br>Handbook</div>
     <div class="s" style="font-size:25px;line-height:1.3">7 pages · free PDF</div></div>`],
+  "app-1-search-1280x720.png": [1280, 720, `<div style="display:flex;height:720px;align-items:center;padding:0 90px;gap:70px">
+    <div class="ink" style="flex:1"><div style="font-size:20px;letter-spacing:.2em;text-transform:uppercase;opacity:.6">The app</div>
+    <div class="t" style="font-size:64px;margin:20px 0 22px">Type what’s<br>happening.</div>
+    <div class="s" style="font-size:28px;line-height:1.35">“they only call when they need something”<br>→ the right chapter, instantly.</div></div>
+    <div class="phone" style="width:290px"><img src="${B}/assets/site/shot-search.jpg"></div></div>`],
+  "app-2-why-1280x720.png": [1280, 720, `<div style="display:flex;height:720px;align-items:center;padding:0 90px;gap:70px">
+    <div class="ink" style="flex:1"><div style="font-size:20px;letter-spacing:.2em;text-transform:uppercase;opacity:.6">Every quote</div>
+    <div class="t" style="font-size:64px;margin:20px 0 22px">Who said it,<br>and why.</div>
+    <div class="s" style="font-size:28px;line-height:1.35">Real quotes with their source,<br>explained in plain English.</div></div>
+    <div class="phone" style="width:290px"><img src="${B}/assets/site/shot-why.jpg"></div></div>`],
+  "app-3-situations-1280x720.png": [1280, 720, `<div style="display:flex;height:720px;align-items:center;padding:0 90px;gap:70px">
+    <div class="ink" style="flex:1"><div style="font-size:20px;letter-spacing:.2em;text-transform:uppercase;opacity:.6">Inside</div>
+    <div class="t" style="font-size:64px;margin:20px 0 22px">14 situations.</div>
+    <div class="s" style="font-size:28px;line-height:1.35">Fake friends, disrespect, betrayal,<br>fear, failure, loss… and what to do today.</div></div>
+    <div class="phone" style="width:290px"><img src="${B}/assets/site/shot-situations.jpg"></div></div>`],
 };
 const b = await chromium.launch({ channel: "msedge" });
 const p = await b.newPage();

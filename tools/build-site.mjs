@@ -251,8 +251,10 @@ ${scripts("../")}
 }
 
 /* ============================================================ LINK IN BIO */
-function linksPage() {
-  return `${head({ title: "pure.wise", desc: "Nothing is yours but your mind. The pure.wise Handbook, a free chapter, and one Stoic quote a day.", og: "og-links.jpg", path: "", depth: 0 })}
+// depth 0 = home (/), depth 1 = /links/ (the address in the TikTok bio): same page, same canonical URL
+function linksPage(depth = 0) {
+  const up = "../".repeat(depth);
+  return `${head({ title: "pure.wise", desc: "Nothing is yours but your mind. The pure.wise Handbook, a free chapter, and one Stoic quote a day.", og: "og-links.jpg", path: "", depth })}
 <body data-page="links">${svgDefs}
 <main class="links-page paper-page">
   ${COLUMN.replace("<svg", '<svg class="mark"')}
@@ -261,15 +263,15 @@ function linksPage() {
   <ul class="link-list">
     <li><a class="btn ink" href="${esc(GUM)}" data-track="links-get-handbook">Get The pure.wise Handbook</a>
       ${C.LAUNCH_NOTE ? `<p class="launch-note">${esc(C.LAUNCH_NOTE)}</p>` : ""}</li>
-    <li><a class="btn paper paper-card" href="free/" data-track="links-free-chapter">Read a free chapter</a></li>
+    <li><a class="btn paper paper-card" href="${up}free/" data-track="links-free-chapter">Read a free chapter</a></li>
     ${C.FREE_SAMPLE_LINK ? `<li><a class="btn paper paper-card" href="${esc(C.FREE_SAMPLE_LINK)}" data-track="links-free-sample">Free sample (PDF)</a></li>` : ""}
     <li><a class="btn paper paper-card" href="${esc(C.TIKTOK_LINK)}" target="_blank" rel="noopener" data-track="links-tiktok">TikTok @pure.wise5</a></li>
     ${C.INSTAGRAM_LINK ? `<li><a class="btn paper paper-card" href="${esc(C.INSTAGRAM_LINK)}" target="_blank" rel="noopener" data-track="links-instagram">Instagram</a></li>` : ""}
   </ul>
   ${C.RECOMMENDED_LINK && C.RECOMMENDED_TEXT ? `<p class="recommend"><a class="btn line sm" href="${esc(C.RECOMMENDED_LINK)}" target="_blank" rel="noopener" data-track="links-recommended">${esc(C.RECOMMENDED_TEXT)}</a></p>` : ""}
-  <p class="tiny" style="margin-top:${C.RECOMMENDED_LINK ? "1.4rem" : "2.4rem"}"><a href="legal/">Privacy & terms</a></p>
+  <p class="tiny" style="margin-top:${C.RECOMMENDED_LINK ? "1.4rem" : "2.4rem"}"><a href="${up}legal/">Privacy & terms</a></p>
 </main>
-${scripts("./")}
+${scripts(up || "./")}
 </body></html>
 `;
 }
@@ -311,7 +313,9 @@ ${scripts("../")}
 `;
 }
 
-fs.writeFileSync("index.html", linksPage());
+fs.writeFileSync("index.html", linksPage(0));
+fs.mkdirSync("links", { recursive: true });
+fs.writeFileSync("links/index.html", linksPage(1));
 // pages that only send visitors on to the new address (old links keep working)
 const redirect = (to, keepHash = false) => `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>pure.wise</title>
 <meta name="robots" content="noindex"><link rel="canonical" href="${SITE}${to}">
@@ -319,7 +323,7 @@ const redirect = (to, keepHash = false) => `<!doctype html><html lang="en"><head
 <script>location.replace(${JSON.stringify(to)}${keepHash ? " + location.hash" : ""});</script></head>
 <body style="font-family:Georgia,serif;padding:2rem">Moved to <a href="${to}">${SITE}${to}</a></body></html>
 `;
-const REDIRECTS = [["links", "/"], ["purewise", "/"], ["purewise/links", "/"], ["purewise/handbook", "/handbook/"],
+const REDIRECTS = [["purewise", "/"], ["purewise/links", "/"], ["purewise/handbook", "/handbook/"],
   ["purewise/free", "/free/"], ["purewise/legal", "/legal/"], ["purewise/app", "/app/", true]];
 for (const [dir, to, h] of REDIRECTS) { fs.mkdirSync(dir, { recursive: true }); fs.writeFileSync(`${dir}/index.html`, redirect(to, h)); }
 // the old app address had its own offline service worker: replace it with one that removes itself and sends the phone to /app/
