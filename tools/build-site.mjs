@@ -251,10 +251,10 @@ ${scripts("../")}
 }
 
 /* ============================================================ LINK IN BIO */
-// depth 0 = home (/), depth 1 = /links/ (the address in the TikTok bio): same page, same canonical URL
+// depth 0 = home (/), depth 1 = /links/ (the address in the TikTok bio): same page; its own canonical URL so GoatCounter counts /links separately
 function linksPage(depth = 0) {
   const up = "../".repeat(depth);
-  return `${head({ title: "pure.wise", desc: "Nothing is yours but your mind. The pure.wise Handbook, a free chapter, and one Stoic quote a day.", og: "og-links.jpg", path: "", depth })}
+  return `${head({ title: "pure.wise", desc: "Nothing is yours but your mind. The pure.wise Handbook, a free chapter, and one Stoic quote a day.", og: "og-links.jpg", path: depth ? "links/" : "", depth })}
 <body data-page="links">${svgDefs}
 <main class="links-page paper-page">
   ${COLUMN.replace("<svg", '<svg class="mark"')}
