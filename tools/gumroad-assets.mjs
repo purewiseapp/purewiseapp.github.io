@@ -48,6 +48,11 @@ const jobs = {
     <div class="t" style="font-size:64px;margin:20px 0 22px">14 situations.</div>
     <div class="s" style="font-size:28px;line-height:1.35">Fake friends, disrespect, betrayal,<br>fear, failure, loss… and what to do today.</div></div>
     <div class="phone" style="width:290px"><img src="${B}/assets/site/shot-situations.jpg"></div></div>`],
+  "app-4-chapter-1280x720.png": [1280, 720, `<div style="display:flex;height:720px;align-items:center;padding:0 90px;gap:70px">
+    <div class="ink" style="flex:1"><div style="font-size:20px;letter-spacing:.2em;text-transform:uppercase;opacity:.6">Chapter I · Fake friends</div>
+    <div class="t" style="font-size:64px;margin:20px 0 22px">The exact words.</div>
+    <div class="s" style="font-size:28px;line-height:1.35">Seneca, Epictetus, Marcus Aurelius:<br>each quote with its source.</div></div>
+    <div class="phone" style="width:290px"><img src="${B}/assets/site/shot-chapter.jpg"></div></div>`],
 };
 const b = await chromium.launch({ channel: "msedge" });
 const p = await b.newPage();
